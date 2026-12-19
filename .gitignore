@@ -1,0 +1,52 @@
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Packaging
+*.egg-info/
+build/
+dist/
+
+# Databases
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Downloaded financial data
+data/raw/
+data/filings/
+
+# Generated evaluation traces
+eval/runs/
+
+# Local caches
+.cache/
+.huggingface/
+
+# IDE
+.vscode/
+.idea/
+
+# Local debugging scripts
+test_groq_connection.py
+groq_tool_check.py
+
+# Archives and backups
+*.zip
+*.bak
+
+# Debugging output
+triage_out.txt

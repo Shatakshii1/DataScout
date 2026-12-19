@@ -1,0 +1,28 @@
+ticker,metric,fiscal_year,period_end,value_usd_millions,status,source_tier,source_url,note
+NVDA,revenue,2023,2023-01-29,26974,web_sourced,sec_exhibit,https://www.sec.gov/Archives/edgar/data/1045810/000104581023000014/q4fy23pr.htm,Q4 FY23 earnings release (8-K Ex. 99.1)
+NVDA,rd_expense,2023,2023-01-29,7339,web_sourced,company_ir,https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2024,FY23 comparative column in the FY24 release
+NVDA,operating_income,2023,2023-01-29,4224,web_sourced,sec_exhibit,https://www.sec.gov/Archives/edgar/data/1045810/000104581023000014/q4fy23pr.htm,Q4 FY23 earnings release (8-K Ex. 99.1)
+NVDA,revenue,2024,2024-01-28,60922,web_sourced,sec_exhibit,https://www.sec.gov/Archives/edgar/data/1045810/000104581025000021/q4fy25pr.htm,FY24 comparative column in the Q4 FY25 release
+NVDA,rd_expense,2024,2024-01-28,8675,web_sourced,company_ir,https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2024,FY24 release income statement
+NVDA,operating_income,2024,2024-01-28,32972,web_sourced,sec_exhibit,https://www.sec.gov/Archives/edgar/data/1045810/000104581025000021/q4fy25pr.htm,FY24 comparative column in the Q4 FY25 release
+NVDA,revenue,2025,2025-01-26,130497,web_sourced,sec_exhibit,https://www.sec.gov/Archives/edgar/data/1045810/000104581025000021/q4fy25pr.htm,Q4 FY25 earnings release (8-K Ex. 99.1)
+NVDA,rd_expense,2025,2025-01-26,12914,web_sourced,third_party_extraction,https://sec-api.io/media/prompts/nvidia-financial-statements/report.html,XBRL extraction of the FY26 10-K (lists us-gaap:ResearchAndDevelopmentExpense); confirm in the FY25 10-K
+NVDA,operating_income,2025,2025-01-26,81453,web_sourced,sec_exhibit,https://www.sec.gov/Archives/edgar/data/1045810/000104581025000021/q4fy25pr.htm,Q4 FY25 earnings release (8-K Ex. 99.1)
+MSFT,revenue,2023,2023-06-30,211915,web_sourced,company_ir,https://www.microsoft.com/en-us/investor/earnings/FY-2024-Q4/segment-revenues,Microsoft investor segment table (FY23 column)
+MSFT,rd_expense,2023,2023-06-30,27195,web_sourced,third_party,https://www.stock-analysis-on.net/NASDAQ/Company/Microsoft-Corp/Financial-Statement/Income-Statement,Aggregator that states it is based on the 10-Ks; two other aggregators agree; confirm in the 10-K
+MSFT,operating_income,2023,2023-06-30,88523,web_sourced,company_ir,https://www.microsoft.com/en-us/investor/earnings/FY-2024-Q4/segment-revenues,Microsoft investor segment table (FY23 column)
+MSFT,revenue,2024,2024-06-30,245122,web_sourced,company_ir,https://www.microsoft.com/en-us/investor/earnings/FY-2024-Q4/segment-revenues,Microsoft investor segment table (FY24 column)
+MSFT,rd_expense,2024,2024-06-30,29510,web_sourced,third_party,https://www.stock-analysis-on.net/NASDAQ/Company/Microsoft-Corp/Financial-Statement/Income-Statement,Aggregator; confirm in the 10-K
+MSFT,operating_income,2024,2024-06-30,109433,web_sourced,sec_exhibit,https://www.sec.gov/Archives/edgar/data/0000789019/000095017025100226/msft-ex99_1.htm,FY24 comparative in the Q4 FY25 release (8-K Ex. 99.1)
+MSFT,revenue,2025,2025-06-30,281724,web_sourced,sec_exhibit,https://www.sec.gov/Archives/edgar/data/0000789019/000095017025100226/msft-ex99_1.htm,Q4 FY25 earnings release (8-K Ex. 99.1)
+MSFT,rd_expense,2025,2025-06-30,32488,web_sourced,third_party,https://www.stock-analysis-on.net/NASDAQ/Company/Microsoft-Corp/Financial-Statement/Income-Statement,Aggregator; confirm in the 10-K
+MSFT,operating_income,2025,2025-06-30,128528,web_sourced,sec_exhibit,https://www.sec.gov/Archives/edgar/data/0000789019/000095017025100226/msft-ex99_1.htm,Q4 FY25 earnings release (8-K Ex. 99.1)
+AMD,revenue,2023,2023-12-30,22680,web_sourced,sec_primary,https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/R3.htm,SEC XBRL viewer page of the FY2025 10-K (accession 0000002488-26-000018)
+AMD,rd_expense,2023,2023-12-30,5872,web_sourced,sec_primary,https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/R3.htm,SEC XBRL viewer page of the FY2025 10-K
+AMD,operating_income,2023,2023-12-30,401,web_sourced,sec_primary,https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/R3.htm,SEC XBRL viewer page of the FY2025 10-K
+AMD,revenue,2024,2024-12-28,25785,web_sourced,sec_primary,https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/R3.htm,SEC XBRL viewer page of the FY2025 10-K
+AMD,rd_expense,2024,2024-12-28,6456,web_sourced,sec_primary,https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/R3.htm,SEC XBRL viewer page of the FY2025 10-K
+AMD,operating_income,2024,2024-12-28,1900,web_sourced,sec_primary,https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/R3.htm,SEC XBRL viewer page of the FY2025 10-K
+AMD,revenue,2025,2025-12-27,34639,web_sourced,sec_primary,https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/R3.htm,SEC XBRL viewer page of the FY2025 10-K
+AMD,rd_expense,2025,2025-12-27,8091,web_sourced,sec_primary,https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/R3.htm,SEC XBRL viewer page of the FY2025 10-K
+AMD,operating_income,2025,2025-12-27,3694,web_sourced,sec_primary,https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/R3.htm,SEC XBRL viewer page of the FY2025 10-K

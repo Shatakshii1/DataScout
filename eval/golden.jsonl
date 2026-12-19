@@ -1,0 +1,22 @@
+{"question": "How do I avoid duplicate messages when a producer retries after a timeout?", "relevant_docs": ["kafka_delivery_semantics.md"]}
+{"question": "What is the difference between at-least-once and exactly-once processing?", "relevant_docs": ["kafka_delivery_semantics.md"]}
+{"question": "What happens to a record that keeps failing every time it is processed?", "relevant_docs": ["dead_letter_queues.md"]}
+{"question": "How do I reprocess failed events after fixing the bug?", "relevant_docs": ["dead_letter_queues.md"]}
+{"question": "Can I add a new column without breaking existing consumers?", "relevant_docs": ["schema_evolution.md"]}
+{"question": "What does backward compatible mean for a schema?", "relevant_docs": ["schema_evolution.md"]}
+{"question": "How do I check that a column has no nulls or duplicates in dbt?", "relevant_docs": ["dbt_testing.md"]}
+{"question": "How do I know a source table stopped receiving new data?", "relevant_docs": ["dbt_testing.md", "data_quality_monitoring.md"]}
+{"question": "How can I query a table as it looked last week?", "relevant_docs": ["iceberg_tables.md"]}
+{"question": "Why are lots of tiny files a problem and how do I fix it?", "relevant_docs": ["iceberg_tables.md"]}
+{"question": "How should I design a pipeline task so it is safe to rerun?", "relevant_docs": ["orchestration_idempotency.md"]}
+{"question": "How do I backfill old data without creating duplicate rows?", "relevant_docs": ["orchestration_idempotency.md"]}
+{"question": "Why combine keyword search with embeddings?", "relevant_docs": ["rag_retrieval_basics.md"]}
+{"question": "How do I measure whether my retrieval is working?", "relevant_docs": ["rag_retrieval_basics.md"]}
+{"question": "What should trigger an alert when row counts suddenly drop?", "relevant_docs": ["data_quality_monitoring.md"]}
+{"question": "How do I merge two ranked result lists without normalizing scores?", "relevant_docs": ["rag_retrieval_basics.md"]}
+{"question": "One malformed record is blocking my whole stream. What should I do with it?", "relevant_docs": ["dead_letter_queues.md"]}
+{"question": "A team upgraded their upstream service and half our downstream jobs crashed overnight.", "relevant_docs": ["schema_evolution.md"]}
+{"question": "Our nightly load was silently skipped and nobody noticed for two days.", "relevant_docs": ["data_quality_monitoring.md", "dbt_testing.md"]}
+{"question": "Someone overwrote production data by mistake. Can I get yesterday's version back?", "relevant_docs": ["iceberg_tables.md"]}
+{"question": "Our search handles synonyms well but fails on part numbers like ERR-4021.", "relevant_docs": ["rag_retrieval_basics.md"]}
+{"question": "The scheduler reran a failed job and now the totals are doubled.", "relevant_docs": ["orchestration_idempotency.md"]}

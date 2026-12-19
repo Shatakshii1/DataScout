@@ -1,0 +1,3852 @@
+{
+  "audit": {
+    "chunks": 3122,
+    "exact_duplicate_groups": [
+      [
+        [
+          "AMD/FY2023/10-K_item-1.md",
+          2
+        ],
+        [
+          "AMD/FY2024/10-K_item-1.md",
+          401
+        ],
+        [
+          "AMD/FY2025/10-K_item-1.md",
+          778
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1.md",
+          13
+        ],
+        [
+          "AMD/FY2024/10-K_item-1.md",
+          492
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1.md",
+          53
+        ],
+        [
+          "AMD/FY2025/10-K_item-1.md",
+          816
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1.md",
+          64
+        ],
+        [
+          "AMD/FY2024/10-K_item-1.md",
+          441
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1.md",
+          75
+        ],
+        [
+          "AMD/FY2024/10-K_item-1.md",
+          451
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1.md",
+          85
+        ],
+        [
+          "AMD/FY2024/10-K_item-1.md",
+          460
+        ],
+        [
+          "AMD/FY2025/10-K_item-1.md",
+          844
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1.md",
+          90
+        ],
+        [
+          "AMD/FY2024/10-K_item-1.md",
+          465
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1.md",
+          92
+        ],
+        [
+          "AMD/FY2024/10-K_item-1.md",
+          467
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1.md",
+          93
+        ],
+        [
+          "AMD/FY2024/10-K_item-1.md",
+          468
+        ],
+        [
+          "AMD/FY2025/10-K_item-1.md",
+          852
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1.md",
+          105
+        ],
+        [
+          "AMD/FY2024/10-K_item-1.md",
+          480
+        ],
+        [
+          "AMD/FY2025/10-K_item-1.md",
+          860
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1.md",
+          106
+        ],
+        [
+          "AMD/FY2024/10-K_item-1.md",
+          481
+        ],
+        [
+          "AMD/FY2025/10-K_item-1.md",
+          861
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1.md",
+          107
+        ],
+        [
+          "AMD/FY2024/10-K_item-1.md",
+          482
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1.md",
+          109
+        ],
+        [
+          "AMD/FY2024/10-K_item-1.md",
+          484
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1.md",
+          110
+        ],
+        [
+          "AMD/FY2024/10-K_item-1.md",
+          485
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1.md",
+          111
+        ],
+        [
+          "AMD/FY2024/10-K_item-1.md",
+          486
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          125
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          505
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          153
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          541
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          912
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          154
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          542
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          155
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          543
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          156
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          544
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          915
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          157
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          545
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          916
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          158
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          546
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          159
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          547
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          918
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          160
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          548
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          919
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          161
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          549
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          920
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          162
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          550
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          2927
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          163
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          551
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          921
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          164
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          552
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          922
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          165
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          553
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          924
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          167
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          555
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          926
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          169
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          557
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          928
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          177
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          563
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          935
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          178
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          564
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          936
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          179
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          565
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          937
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          188
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          567
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          939
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          189
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          568
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          940
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          191
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          570
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          192
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          571
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          943
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          193
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          572
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          194
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          573
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          945
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          200
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          579
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          201
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          580
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          951
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          202
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          581
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          952
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          205
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          583
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          954
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          212
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          589
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          214
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          591
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          963
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          215
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          592
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          964
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          216
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          593
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          217
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          594
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          966
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          218
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          595
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          967
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          219
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          596
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          968
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          222
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          599
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          971
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          223
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          600
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          972
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          224
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          601
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          973
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          225
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          602
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          974
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          226
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          603
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          975
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          227
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          604
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          976
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          228
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          605
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          977
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          230
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          607
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          979
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          231
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          608
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          980
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          232
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          609
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          981
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          233
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          610
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          982
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          234
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          611
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          983
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          235
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          612
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          984
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          245
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          622
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          246
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          623
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          247
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          624
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          248
+        ],
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2687
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          253
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          632
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1015
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          254
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          633
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1016
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          258
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          637
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          262
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          640
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1023
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          263
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          641
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1024
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          264
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          642
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1025
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          267
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          645
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1029
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          268
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          646
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1030
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          269
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          647
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1031
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          271
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          649
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1033
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          272
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          650
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1034
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          273
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          651
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1035
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          274
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          652
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1036
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          276
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          654
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1038
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          280
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          658
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1042
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          281
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          659
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1043
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          299
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1069
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          308
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          675
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1059
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          309
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          676
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          332
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1091
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-1A.md",
+          333
+        ],
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          711
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-7.md",
+          349
+        ],
+        [
+          "AMD/FY2024/10-K_item-7.md",
+          727
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-7.md",
+          350
+        ],
+        [
+          "AMD/FY2024/10-K_item-7.md",
+          728
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-7.md",
+          351
+        ],
+        [
+          "AMD/FY2024/10-K_item-7.md",
+          729
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-7.md",
+          353
+        ],
+        [
+          "AMD/FY2025/10-K_item-7.md",
+          1117
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-7.md",
+          354
+        ],
+        [
+          "AMD/FY2024/10-K_item-7.md",
+          732
+        ],
+        [
+          "AMD/FY2025/10-K_item-7.md",
+          1118
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-7.md",
+          355
+        ],
+        [
+          "AMD/FY2024/10-K_item-7.md",
+          733
+        ],
+        [
+          "AMD/FY2025/10-K_item-7.md",
+          1119
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-7.md",
+          357
+        ],
+        [
+          "AMD/FY2024/10-K_item-7.md",
+          735
+        ],
+        [
+          "AMD/FY2025/10-K_item-7.md",
+          1121
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-7.md",
+          358
+        ],
+        [
+          "AMD/FY2024/10-K_item-7.md",
+          736
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-7.md",
+          359
+        ],
+        [
+          "AMD/FY2024/10-K_item-7.md",
+          737
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-7.md",
+          360
+        ],
+        [
+          "AMD/FY2024/10-K_item-7.md",
+          738
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-7.md",
+          362
+        ],
+        [
+          "AMD/FY2025/10-K_item-7.md",
+          1127
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-7.md",
+          363
+        ],
+        [
+          "AMD/FY2024/10-K_item-7.md",
+          741
+        ]
+      ],
+      [
+        [
+          "AMD/FY2023/10-K_item-7.md",
+          364
+        ],
+        [
+          "AMD/FY2024/10-K_item-7.md",
+          742
+        ]
+      ],
+      [
+        [
+          "AMD/FY2024/10-K_item-1.md",
+          406
+        ],
+        [
+          "AMD/FY2025/10-K_item-1.md",
+          783
+        ]
+      ],
+      [
+        [
+          "AMD/FY2024/10-K_item-1.md",
+          453
+        ],
+        [
+          "AMD/FY2025/10-K_item-1.md",
+          837
+        ]
+      ],
+      [
+        [
+          "AMD/FY2024/10-K_item-1.md",
+          494
+        ],
+        [
+          "AMD/FY2025/10-K_item-1.md",
+          873
+        ]
+      ],
+      [
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          513
+        ],
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2550
+        ]
+      ],
+      [
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          526
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          898
+        ]
+      ],
+      [
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          554
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          925
+        ]
+      ],
+      [
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          556
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          927
+        ]
+      ],
+      [
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          559
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          930
+        ]
+      ],
+      [
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          569
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          941
+        ]
+      ],
+      [
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          638
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1020
+        ]
+      ],
+      [
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          648
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1032
+        ]
+      ],
+      [
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          655
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1039
+        ]
+      ],
+      [
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          656
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1040
+        ]
+      ],
+      [
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          657
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1041
+        ]
+      ],
+      [
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          670
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1054
+        ]
+      ],
+      [
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          671
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1055
+        ]
+      ],
+      [
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          672
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1056
+        ]
+      ],
+      [
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          674
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1058
+        ]
+      ],
+      [
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          702
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1082
+        ]
+      ],
+      [
+        [
+          "AMD/FY2024/10-K_item-1A.md",
+          705
+        ],
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          1085
+        ]
+      ],
+      [
+        [
+          "AMD/FY2024/10-K_item-7.md",
+          734
+        ],
+        [
+          "AMD/FY2025/10-K_item-7.md",
+          1120
+        ]
+      ],
+      [
+        [
+          "AMD/FY2025/10-K_item-1A.md",
+          923
+        ],
+        [
+          "NVDA/FY2023/10-K_item-1A.md",
+          2259
+        ],
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2602
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          2940
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-1.md",
+          1166
+        ],
+        [
+          "MSFT/FY2024/10-K_item-1.md",
+          1506
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1.md",
+          1841
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-1.md",
+          1167
+        ],
+        [
+          "MSFT/FY2024/10-K_item-1.md",
+          1507
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1.md",
+          1842
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-1.md",
+          1168
+        ],
+        [
+          "MSFT/FY2024/10-K_item-1.md",
+          1508
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1.md",
+          1843
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-1.md",
+          1230
+        ],
+        [
+          "MSFT/FY2024/10-K_item-1.md",
+          1560
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-1.md",
+          1231
+        ],
+        [
+          "MSFT/FY2024/10-K_item-1.md",
+          1561
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-1.md",
+          1245
+        ],
+        [
+          "MSFT/FY2024/10-K_item-1.md",
+          1576
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-1.md",
+          1269
+        ],
+        [
+          "MSFT/FY2024/10-K_item-1.md",
+          1601
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-1.md",
+          1275
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1.md",
+          1910
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-1.md",
+          1287
+        ],
+        [
+          "MSFT/FY2024/10-K_item-1.md",
+          1622
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1.md",
+          1923
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-1.md",
+          1288
+        ],
+        [
+          "MSFT/FY2024/10-K_item-1.md",
+          1623
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-1A.md",
+          1316
+        ],
+        [
+          "MSFT/FY2024/10-K_item-1A.md",
+          1646
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-1A.md",
+          1317
+        ],
+        [
+          "MSFT/FY2024/10-K_item-1A.md",
+          1647
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-1A.md",
+          1361
+        ],
+        [
+          "MSFT/FY2024/10-K_item-1A.md",
+          1695
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-1A.md",
+          1364
+        ],
+        [
+          "MSFT/FY2024/10-K_item-1A.md",
+          1699
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-1A.md",
+          1367
+        ],
+        [
+          "MSFT/FY2024/10-K_item-1A.md",
+          1701
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-1A.md",
+          1377
+        ],
+        [
+          "MSFT/FY2024/10-K_item-1A.md",
+          1736
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-1A.md",
+          1403
+        ],
+        [
+          "MSFT/FY2024/10-K_item-1A.md",
+          1742
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-1A.md",
+          1404
+        ],
+        [
+          "MSFT/FY2024/10-K_item-1A.md",
+          1743
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-7.md",
+          1416
+        ],
+        [
+          "MSFT/FY2024/10-K_item-7.md",
+          1757
+        ],
+        [
+          "MSFT/FY2025/10-K_item-7.md",
+          2053
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-7.md",
+          1417
+        ],
+        [
+          "MSFT/FY2024/10-K_item-7.md",
+          1758
+        ],
+        [
+          "MSFT/FY2025/10-K_item-7.md",
+          2054
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-7.md",
+          1424
+        ],
+        [
+          "MSFT/FY2024/10-K_item-7.md",
+          1763
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-7.md",
+          1462
+        ],
+        [
+          "MSFT/FY2024/10-K_item-7.md",
+          1798
+        ],
+        [
+          "MSFT/FY2025/10-K_item-7.md",
+          2091
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-7.md",
+          1463
+        ],
+        [
+          "MSFT/FY2024/10-K_item-7.md",
+          1799
+        ],
+        [
+          "MSFT/FY2025/10-K_item-7.md",
+          2092
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-7.md",
+          1464
+        ],
+        [
+          "MSFT/FY2024/10-K_item-7.md",
+          1800
+        ],
+        [
+          "MSFT/FY2025/10-K_item-7.md",
+          2093
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-7.md",
+          1465
+        ],
+        [
+          "MSFT/FY2024/10-K_item-7.md",
+          1802
+        ],
+        [
+          "MSFT/FY2025/10-K_item-7.md",
+          2094
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-7.md",
+          1466
+        ],
+        [
+          "MSFT/FY2024/10-K_item-7.md",
+          1803
+        ],
+        [
+          "MSFT/FY2025/10-K_item-7.md",
+          2095
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-7.md",
+          1480
+        ],
+        [
+          "MSFT/FY2025/10-K_item-7.md",
+          2105
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-7.md",
+          1482
+        ],
+        [
+          "MSFT/FY2024/10-K_item-7.md",
+          1817
+        ],
+        [
+          "MSFT/FY2025/10-K_item-7.md",
+          2107
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-7.md",
+          1483
+        ],
+        [
+          "MSFT/FY2024/10-K_item-7.md",
+          1818
+        ],
+        [
+          "MSFT/FY2025/10-K_item-7.md",
+          2108
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-7.md",
+          1485
+        ],
+        [
+          "MSFT/FY2024/10-K_item-7.md",
+          1820
+        ],
+        [
+          "MSFT/FY2025/10-K_item-7.md",
+          2110
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-7.md",
+          1486
+        ],
+        [
+          "MSFT/FY2024/10-K_item-7.md",
+          1821
+        ],
+        [
+          "MSFT/FY2025/10-K_item-7.md",
+          2111
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-7.md",
+          1487
+        ],
+        [
+          "MSFT/FY2024/10-K_item-7.md",
+          1822
+        ],
+        [
+          "MSFT/FY2025/10-K_item-7.md",
+          2112
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-7.md",
+          1488
+        ],
+        [
+          "MSFT/FY2024/10-K_item-7.md",
+          1823
+        ],
+        [
+          "MSFT/FY2025/10-K_item-7.md",
+          2113
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-7.md",
+          1491
+        ],
+        [
+          "MSFT/FY2024/10-K_item-7.md",
+          1826
+        ],
+        [
+          "MSFT/FY2025/10-K_item-7.md",
+          2116
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-7.md",
+          1492
+        ],
+        [
+          "MSFT/FY2024/10-K_item-7.md",
+          1827
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-7.md",
+          1493
+        ],
+        [
+          "MSFT/FY2024/10-K_item-7.md",
+          1828
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-7.md",
+          1495
+        ],
+        [
+          "MSFT/FY2024/10-K_item-7.md",
+          1830
+        ],
+        [
+          "MSFT/FY2025/10-K_item-7.md",
+          2120
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-7.md",
+          1496
+        ],
+        [
+          "MSFT/FY2024/10-K_item-7.md",
+          1831
+        ],
+        [
+          "MSFT/FY2025/10-K_item-7.md",
+          2121
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-7.md",
+          1499
+        ],
+        [
+          "MSFT/FY2024/10-K_item-7.md",
+          1834
+        ],
+        [
+          "MSFT/FY2025/10-K_item-7.md",
+          2123
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-7.md",
+          1500
+        ],
+        [
+          "MSFT/FY2024/10-K_item-7.md",
+          1835
+        ],
+        [
+          "MSFT/FY2025/10-K_item-7.md",
+          2124
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2023/10-K_item-7A.md",
+          1503
+        ],
+        [
+          "MSFT/FY2024/10-K_item-7A.md",
+          1838
+        ],
+        [
+          "MSFT/FY2025/10-K_item-7A.md",
+          2127
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2024/10-K_item-1.md",
+          1572
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1.md",
+          1879
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2024/10-K_item-1.md",
+          1577
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1.md",
+          1883
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2024/10-K_item-1.md",
+          1599
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1.md",
+          1900
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2024/10-K_item-1.md",
+          1600
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1.md",
+          1901
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2024/10-K_item-1.md",
+          1605
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1.md",
+          1908
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2024/10-K_item-1.md",
+          1615
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1.md",
+          1916
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2024/10-K_item-1A.md",
+          1629
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1A.md",
+          1930
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2024/10-K_item-1A.md",
+          1656
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1A.md",
+          1955
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2024/10-K_item-1A.md",
+          1669
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1A.md",
+          1969
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2024/10-K_item-1A.md",
+          1670
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1A.md",
+          1970
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2024/10-K_item-1A.md",
+          1673
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1A.md",
+          1973
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2024/10-K_item-1A.md",
+          1674
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1A.md",
+          1974
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2024/10-K_item-1A.md",
+          1682
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1A.md",
+          1985
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2024/10-K_item-1A.md",
+          1683
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1A.md",
+          1986
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2024/10-K_item-1A.md",
+          1698
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1A.md",
+          2040
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2024/10-K_item-1A.md",
+          1714
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1A.md",
+          2011
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2024/10-K_item-1A.md",
+          1717
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1A.md",
+          2014
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2024/10-K_item-1A.md",
+          1718
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1A.md",
+          2015
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2024/10-K_item-1A.md",
+          1727
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1A.md",
+          2022
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2024/10-K_item-1A.md",
+          1728
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1A.md",
+          2023
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2024/10-K_item-1A.md",
+          1730
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1A.md",
+          2025
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2024/10-K_item-1A.md",
+          1735
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1A.md",
+          2031
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2024/10-K_item-1A.md",
+          1737
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1A.md",
+          2032
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2024/10-K_item-1A.md",
+          1740
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1A.md",
+          2035
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2024/10-K_item-1A.md",
+          1746
+        ],
+        [
+          "MSFT/FY2025/10-K_item-1A.md",
+          2043
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2024/10-K_item-7.md",
+          1797
+        ],
+        [
+          "MSFT/FY2025/10-K_item-7.md",
+          2090
+        ]
+      ],
+      [
+        [
+          "MSFT/FY2024/10-K_item-7.md",
+          1825
+        ],
+        [
+          "MSFT/FY2025/10-K_item-7.md",
+          2115
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2023/10-K_item-1.md",
+          2157
+        ],
+        [
+          "NVDA/FY2024/10-K_item-1.md",
+          2463
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2023/10-K_item-1.md",
+          2182
+        ],
+        [
+          "NVDA/FY2024/10-K_item-1.md",
+          2485
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1.md",
+          2829
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2023/10-K_item-1.md",
+          2183
+        ],
+        [
+          "NVDA/FY2024/10-K_item-1.md",
+          2486
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1.md",
+          2830
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2023/10-K_item-1.md",
+          2215
+        ],
+        [
+          "NVDA/FY2024/10-K_item-1.md",
+          2522
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1.md",
+          2868
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2023/10-K_item-1.md",
+          2216
+        ],
+        [
+          "NVDA/FY2024/10-K_item-1.md",
+          2523
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1.md",
+          2869
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2023/10-K_item-1A.md",
+          2269
+        ],
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2586
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2023/10-K_item-1A.md",
+          2298
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          2963
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2023/10-K_item-1A.md",
+          2333
+        ],
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2669
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2023/10-K_item-1A.md",
+          2335
+        ],
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2671
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          3024
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2023/10-K_item-1A.md",
+          2337
+        ],
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2673
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          3026
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2023/10-K_item-1A.md",
+          2361
+        ],
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2699
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2023/10-K_item-1A.md",
+          2363
+        ],
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2701
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2023/10-K_item-1A.md",
+          2364
+        ],
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2702
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2023/10-K_item-7.md",
+          2425
+        ],
+        [
+          "NVDA/FY2024/10-K_item-7.md",
+          2766
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2023/10-K_item-7.md",
+          2427
+        ],
+        [
+          "NVDA/FY2024/10-K_item-7.md",
+          2768
+        ],
+        [
+          "NVDA/FY2025/10-K_item-7.md",
+          3116
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1.md",
+          2437
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1.md",
+          2776
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1.md",
+          2438
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1.md",
+          2777
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1.md",
+          2441
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1.md",
+          2780
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1.md",
+          2448
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1.md",
+          2788
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1.md",
+          2480
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1.md",
+          2822
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1.md",
+          2481
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1.md",
+          2823
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1.md",
+          2482
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1.md",
+          2824
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1.md",
+          2487
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1.md",
+          2831
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1.md",
+          2488
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1.md",
+          2832
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1.md",
+          2492
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1.md",
+          2836
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1.md",
+          2500
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1.md",
+          2848
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1.md",
+          2521
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1.md",
+          2867
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2574
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          2912
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2575
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          2913
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2580
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          2918
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2581
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          2919
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2592
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          2931
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2593
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          2932
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2597
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          2936
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2603
+        ],
+        [
+          "NVDA/FY2024/10-K_item-7.md",
+          2719
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2604
+        ],
+        [
+          "NVDA/FY2024/10-K_item-7.md",
+          2720
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2606
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          2946
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2607
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          2947
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2610
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          2950
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2618
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          2957
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2619
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          2958
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2627
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          2967
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2628
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          2968
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2629
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          2969
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2646
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          2987
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2647
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          2988
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2649
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          2992
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2650
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          2993
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2666
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          3018
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2670
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          3023
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2672
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          3025
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2688
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          3040
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2689
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          3041
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2690
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          3042
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2696
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          3048
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-1A.md",
+          2697
+        ],
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          3049
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-7.md",
+          2733
+        ],
+        [
+          "NVDA/FY2025/10-K_item-7.md",
+          3081
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-7.md",
+          2734
+        ],
+        [
+          "NVDA/FY2025/10-K_item-7.md",
+          3082
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2024/10-K_item-7.md",
+          2735
+        ],
+        [
+          "NVDA/FY2025/10-K_item-7.md",
+          3083
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2025/10-K_item-1.md",
+          2839
+        ],
+        [
+          "NVDA/FY2025/10-K_item-7.md",
+          3063
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2025/10-K_item-1.md",
+          2840
+        ],
+        [
+          "NVDA/FY2025/10-K_item-7.md",
+          3064
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2025/10-K_item-1.md",
+          2842
+        ],
+        [
+          "NVDA/FY2025/10-K_item-7.md",
+          3067
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2025/10-K_item-1.md",
+          2843
+        ],
+        [
+          "NVDA/FY2025/10-K_item-7.md",
+          3068
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2025/10-K_item-1.md",
+          2844
+        ],
+        [
+          "NVDA/FY2025/10-K_item-7.md",
+          3069
+        ]
+      ],
+      [
+        [
+          "NVDA/FY2025/10-K_item-1A.md",
+          2895
+        ],
+        [
+          "NVDA/FY2025/10-K_item-7.md",
+          3059
+        ]
+      ]
+    ],
+    "possible_repeated_prefixes": [
+      [
+        "AMD/FY2024/10-K_item-1A.md",
+        497
+      ],
+      [
+        "AMD/FY2024/10-K_item-1A.md",
+        510
+      ],
+      [
+        "MSFT/FY2024/10-K_item-7.md",
+        1794
+      ]
+    ]
+  },
+  "modes": {
+    "bm25": {
+      "summary": {
+        "hit@1": 0.0,
+        "hit@3": 0.3333333333333333,
+        "hit@5": 0.6666666666666666,
+        "mrr@5": 0.19444444444444442
+      },
+      "cases": [
+        {
+          "id": "nv2025",
+          "rank": 4,
+          "error": null,
+          "hits": [
+            {
+              "doc_id": "NVDA/FY2025/10-K_item-1A.md",
+              "title": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "text": "Individuals, groups of hackers and sophisticated organizations, including nation-states and nation-state-supported actors, and other threat actors have engaged and are expected to continue to engage in cyber-attacks. Additionally, some actors are using AI technology to launch more automated, targeted and coordinated attacks. Due to geopolitical conflicts and during times of war or other major conflicts, we and the third parties we rely upon may be subject to a heightened risk of cyber-attacks that could materially disrupt our ability to provide services and products. We may also face cybersecurity threats due to error or intentional misconduct by employees, contractors or other third-party service providers. Certain aspects of effective cybersecurity are dependent upon our employees, contractors and/or other third-party service providers safeguarding our sensitive information and",
+              "score": 5.1659,
+              "chunk_id": 2924,
+              "ticker": "NVDA",
+              "fiscal_year": 2025,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2025-01-26",
+              "filed": "2025-02-26",
+              "accession": "0001045810-25-000023",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/"
+            },
+            {
+              "doc_id": "NVDA/FY2025/10-K_item-1A.md",
+              "title": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "text": "in which we are investing or are acquiring.\n\nAdditional risks related to acquisitions include, but are not limited to:\n\n•difficulty in integrating the technology, systems, products, policies, processes, or operations and integrating and retaining the employees, including key personnel, of the acquired business;\n\n•assumption of liabilities and incurring amortization expenses, impairment charges to goodwill or write-downs of acquired assets;\n\n•integrating accounting, forecasting and controls, procedures and reporting cycles;\n\n•coordinating and integrating operations, particularly in countries in which we do not currently operate;\n\n•stock price impact, fines, fees or reputation harm if we are unable to obtain regulatory approval for an acquisition or are otherwise unable to close an acquisition;",
+              "score": 4.8275,
+              "chunk_id": 2956,
+              "ticker": "NVDA",
+              "fiscal_year": 2025,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2025-01-26",
+              "filed": "2025-02-26",
+              "accession": "0001045810-25-000023",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/"
+            },
+            {
+              "doc_id": "NVDA/FY2025/10-K_item-1A.md",
+              "title": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "text": "disclosure or reporting standards or legal requirements. We could also incur additional costs and require additional resources to monitor, report, and comply with various corporate sustainability practices and legal requirements, choose not to conduct business with potential customers and suppliers, or discontinue or not expand business with existing customers and suppliers due to our policies. These factors and increased disclosure may negatively harm our brand, reputation and business activities or expose us to liability.",
+              "score": 4.5126,
+              "chunk_id": 3016,
+              "ticker": "NVDA",
+              "fiscal_year": 2025,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2025-01-26",
+              "filed": "2025-02-26",
+              "accession": "0001045810-25-000023",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/"
+            },
+            {
+              "doc_id": "NVDA/FY2025/10-K_item-1A.md",
+              "title": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "text": "process technologies such as advanced process node technologies and memory designs needed to manufacture our products;\n\n•failure by our suppliers to comply with our policies and expectations and emerging regulatory requirements;\n\n•limited number and geographic concentration of global suppliers, foundries, contract manufacturers, assembly and test providers and memory manufacturers;\n\n•loss of a supplier and additional expense and/or production delays as a result of qualifying a new foundry or subcontractor and commencing volume production or testing in the event of a loss, addition or change of a supplier;\n\n•lack of direct control over product quantity, quality, and delivery schedules;\n\n•integration of new suppliers and contract manufacturers creating more complexity in managing multiple suppliers with variations in production planning, execution, and logistics;",
+              "score": 4.425,
+              "chunk_id": 2905,
+              "ticker": "NVDA",
+              "fiscal_year": 2025,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2025-01-26",
+              "filed": "2025-02-26",
+              "accession": "0001045810-25-000023",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/"
+            },
+            {
+              "doc_id": "NVDA/FY2025/10-K_item-1A.md",
+              "title": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "text": "the United States, the United Kingdom, China, and South Korea regarding our sales of GPUs and other NVIDIA products, our efforts to allocate supply, foundation models and our investments, partnerships and other agreements with companies developing foundation models, the markets in which we compete and our competition, our strategies, roadmaps, and efforts to develop, market, and sell hardware, software, and system solutions, and our agreements with customers, suppliers, and partners. We expect to receive additional requests for information in the future. Such requests may be expensive and burdensome and could negatively impact our business and our relationships with customers, suppliers, and partners.",
+              "score": 4.1615,
+              "chunk_id": 2977,
+              "ticker": "NVDA",
+              "fiscal_year": 2025,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2025-01-26",
+              "filed": "2025-02-26",
+              "accession": "0001045810-25-000023",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/"
+            }
+          ]
+        },
+        {
+          "id": "nv2024",
+          "rank": null,
+          "error": "wrong_passage",
+          "hits": [
+            {
+              "doc_id": "NVDA/FY2024/10-K_item-1A.md",
+              "title": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "text": "During the third quarter of fiscal year 2023, the USG announced export restrictions and export licensing requirements targeting China’s semiconductor and supercomputing industries. These restrictions impact exports of certain chips, as well as software, hardware, equipment and technology used to develop, produce and manufacture certain chips to China (including Hong Kong and Macau) and Russia, and specifically impact our A100 and H100 integrated circuits, DGX or any other systems or boards which incorporate A100 or H100 integrated circuits. The licensing requirements also apply to any future NVIDIA integrated circuit achieving certain peak performance and chip-to-chip I/O performance thresholds, as well as any system or board that includes those circuits. There are also now licensing requirements to export a wide array of products, including networking products, destined for certain end",
+              "score": 8.7375,
+              "chunk_id": 2649,
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2024-01-28",
+              "filed": "2024-02-21",
+              "accession": "0001045810-24-000029",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/"
+            },
+            {
+              "doc_id": "NVDA/FY2024/10-K_item-1A.md",
+              "title": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "text": "example by imposing license conditions on the use of products to be exported to certain countries, or by requiring chip tracking and throttling mechanisms that would disable or impair GPUs if certain system or use conditions are detected. The USG has already imposed export controls restricting certain gaming GPUs, and if the USG expands such controls to restrict additional gaming products, it may disrupt a significant portion of our supply and distribution chain and negatively impact sales of such products to markets outside China, including the U.S. and Europe. Export controls may disrupt our supply and distribution chain for a substantial portion of our products, which are warehoused in and distributed from Hong Kong. Export controls restricting our ability to sell datacenter GPUs may also negatively impact demand for our networking products used in servers containing our GPUs. The USG",
+              "score": 5.4392,
+              "chunk_id": 2658,
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2024-01-28",
+              "filed": "2024-02-21",
+              "accession": "0001045810-24-000029",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/"
+            },
+            {
+              "doc_id": "NVDA/FY2024/10-K_item-1A.md",
+              "title": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "text": "Risks Related to Demand, Supply and Manufacturing\n\nFailure to estimate customer demand accurately has led and could lead to mismatches between supply and demand.\n\nWe use third parties to manufacture and assemble our products, and we have long manufacturing lead times. We are not provided guaranteed wafer, component and capacity supply, and our supply deliveries and production may be non-linear within a quarter or year. If our estimates of customer demand are inaccurate, as we have experienced in the past, there could be a significant mismatch between supply and demand. This mismatch has resulted in both product shortages and excess inventory, has varied across our market platforms, and has significantly harmed our financial results.",
+              "score": 5.191,
+              "chunk_id": 2540,
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2024-01-28",
+              "filed": "2024-02-21",
+              "accession": "0001045810-24-000029",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/"
+            },
+            {
+              "doc_id": "NVDA/FY2024/10-K_item-1A.md",
+              "title": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "text": "Taiwan where the manufacture of our product components and final assembly of our products are concentrated may result in changing regulatory requirements, and other disruptions that could impact our operations and operating strategies, product demand, access to global markets, hiring, and profitability. For example, other countries have restricted and may continue in the future to restrict business with the State of Israel, where we have engineering, sales support operations and manufacturing, and companies with Israeli operations, including by economic boycotts. Our operations could be harmed and our costs could increase if manufacturing, logistics or other operations are disrupted for any reason, including natural disasters, high heat events or water shortages, power shortages, information technology system failures or cyber-attacks, military actions or economic, business, labor,",
+              "score": 5.0983,
+              "chunk_id": 2600,
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2024-01-28",
+              "filed": "2024-02-21",
+              "accession": "0001045810-24-000029",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/"
+            },
+            {
+              "doc_id": "NVDA/FY2024/10-K_item-1A.md",
+              "title": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "text": "We may commence legal proceedings to protect our IP rights, which may increase our operating expenses. We could be subject to countersuits as a result. If infringement claims are made against us or our products are found to infringe a third party’s IP, we or one of our indemnitees may have to seek a license to the third party’s IP rights. If we or one of our indemnitees is unable to obtain such a license on acceptable terms or at all, we could be subject to substantial liabilities or have to suspend or discontinue the manufacture and sale of one or more of our products. We may also have to make royalty or other payments or cross license our technology. If these arrangements are not concluded on commercially reasonable terms, our business could be negatively impacted. Furthermore, the indemnification of a customer or other indemnitee may increase our operating expenses and negatively",
+              "score": 4.9772,
+              "chunk_id": 2670,
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2024-01-28",
+              "filed": "2024-02-21",
+              "accession": "0001045810-24-000029",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/"
+            }
+          ]
+        },
+        {
+          "id": "nv2023",
+          "rank": 3,
+          "error": null,
+          "hits": [
+            {
+              "doc_id": "NVDA/FY2023/10-K_item-1A.md",
+              "title": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "text": "condition, results of operations or reputation.\n\nRisk Factors Summary\n\nRisks Related to Our Industry and Markets\n\n•Failure to meet the evolving needs of our industry and markets may adversely impact our financial results.\n\n15\n\nTable of Contents\n\n•Competition in our current and target markets could cause us to lose market share and revenue.\n\nRisks Related to Demand, Supply and Manufacturing\n\n•Failure to estimate customer demand properly has led and could lead to mismatches between supply and demand.\n\n•Dependency on third-party suppliers and their technology reduces our control over product quantity and quality, manufacturing yields, development, enhancement, and product delivery schedules and could harm our business.\n\n•Defects in our products have caused and could cause us to incur significant expenses to remediate and can damage our business.",
+              "score": 8.7675,
+              "chunk_id": 2218,
+              "ticker": "NVDA",
+              "fiscal_year": 2023,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2023-01-29",
+              "filed": "2023-02-24",
+              "accession": "0001045810-23-000017",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/"
+            },
+            {
+              "doc_id": "NVDA/FY2023/10-K_item-1A.md",
+              "title": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "text": "other processes due to closures related to heat waves or other natural disasters and electricity conservation efforts.\n\nDefects in our products have caused and could cause us to incur significant expenses to remediate, which can damage our reputation and cause us to lose market share.",
+              "score": 5.6409,
+              "chunk_id": 2254,
+              "ticker": "NVDA",
+              "fiscal_year": 2023,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2023-01-29",
+              "filed": "2023-02-24",
+              "accession": "0001045810-23-000017",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/"
+            },
+            {
+              "doc_id": "NVDA/FY2023/10-K_item-1A.md",
+              "title": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "text": "24\n\nTable of Contents\n\nunexpected costs to achieve such a goal. We may also experience contractual disputes due to supply chain delays arising from climate change-related disruptions, which could result in increased litigation and costs.\n\nWe also face risks related to business trends that may be influenced by climate change concerns. We may face decreased demand for computationally powerful but energy intensive products, such as our GPUs, despite their energy efficient design and operation, and/or increased consumer or customer expectations around the energy efficiency of our products, could negatively impact our business.\n\nWe may not be able to realize the potential benefits of business investments or acquisitions, and we may not be able to successfully integrate acquisition targets, which could hurt our ability to grow our business, develop new products or sell our products.",
+              "score": 5.509,
+              "chunk_id": 2288,
+              "ticker": "NVDA",
+              "fiscal_year": 2023,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2023-01-29",
+              "filed": "2023-02-24",
+              "accession": "0001045810-23-000017",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/"
+            },
+            {
+              "doc_id": "NVDA/FY2023/10-K_item-1A.md",
+              "title": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "text": "If we are unable to successfully compete in this environment, demand for our products, services and technologies could decrease, which would cause our revenue to decline.",
+              "score": 4.7517,
+              "chunk_id": 2231,
+              "ticker": "NVDA",
+              "fiscal_year": 2023,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2023-01-29",
+              "filed": "2023-02-24",
+              "accession": "0001045810-23-000017",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/"
+            },
+            {
+              "doc_id": "NVDA/FY2023/10-K_item-1A.md",
+              "title": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "text": "in our products have caused and could cause us to incur significant expenses to remediate and can damage our business.\n\nRisks Related to Our Global Operating Business\n\n•Adverse economic conditions may harm our business.\n\n•International operations are a significant part of our business, and economic, political, business, and other changes in the regions in which we operate may expose us to risks that could harm our business.\n\n•Product, system security, and data breaches and cyber-attacks could disrupt our operations and adversely affect our financial condition, stock price and reputation.\n\n•Business disruptions could harm our operations and financial results.\n\n•Climate change may have a long-term impact on our business.\n\n•We may not be able to realize the potential benefits of business investments or acquisitions, nor successfully integrate acquisition targets.",
+              "score": 4.6341,
+              "chunk_id": 2219,
+              "ticker": "NVDA",
+              "fiscal_year": 2023,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2023-01-29",
+              "filed": "2023-02-24",
+              "accession": "0001045810-23-000017",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/"
+            }
+          ]
+        }
+      ]
+    },
+    "vector": {
+      "summary": {
+        "hit@1": 0.3333333333333333,
+        "hit@3": 0.3333333333333333,
+        "hit@5": 0.3333333333333333,
+        "mrr@5": 0.3333333333333333
+      },
+      "cases": [
+        {
+          "id": "nv2025",
+          "rank": 1,
+          "error": null,
+          "hits": [
+            {
+              "doc_id": "NVDA/FY2025/10-K_item-1A.md",
+              "title": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "text": "more complexity in managing multiple suppliers with variations in production planning, execution, and logistics;\n\n•suppliers or their suppliers failing to provide high quality products and/or making changes to their products without our qualification;\n\n•delays in product shipments, shortages, a decrease in product quality and/or higher expenses in the event our subcontractors or foundries prioritize our competitors’ or other customers’ orders over ours;\n\n•requirements to place orders that are not cancellable upon changes in demand or requirements to prepay for supply in advance;\n\n•low manufacturing yields resulting from issues in our product design or a foundry’s proprietary process technology;\n\n•suppliers extending lead times and/or increasing costs during shortages; and",
+              "score": 0.7181,
+              "chunk_id": 2906,
+              "ticker": "NVDA",
+              "fiscal_year": 2025,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2025-01-26",
+              "filed": "2025-02-26",
+              "accession": "0001045810-25-000023",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/"
+            },
+            {
+              "doc_id": "NVDA/FY2025/10-K_item-1A.md",
+              "title": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "text": "Dependency on third-party suppliers and their technology to manufacture, assemble, test, or package our products reduces our control over product quantity and quality, manufacturing yields, and product delivery schedules and could harm our business.\n\nWe depend on foundries to manufacture our semiconductor wafers using their fabrication equipment and techniques. We do not assemble, test, or package our products, but instead contract with independent subcontractors. These subcontractors assist with procuring components used in our systems, boards, and products. We face risks which have adversely affected or could adversely affect our ability to meet customer demand and scale our supply chain, negatively impact longer-term demand for our products and services, and adversely affect our business operations, gross margin, revenue and/or financial results, including:",
+              "score": 0.7034,
+              "chunk_id": 2903,
+              "ticker": "NVDA",
+              "fiscal_year": 2025,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2025-01-26",
+              "filed": "2025-02-26",
+              "accession": "0001045810-25-000023",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/"
+            },
+            {
+              "doc_id": "NVDA/FY2025/10-K_item-1A.md",
+              "title": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "text": "process technologies such as advanced process node technologies and memory designs needed to manufacture our products;\n\n•failure by our suppliers to comply with our policies and expectations and emerging regulatory requirements;\n\n•limited number and geographic concentration of global suppliers, foundries, contract manufacturers, assembly and test providers and memory manufacturers;\n\n•loss of a supplier and additional expense and/or production delays as a result of qualifying a new foundry or subcontractor and commencing volume production or testing in the event of a loss, addition or change of a supplier;\n\n•lack of direct control over product quantity, quality, and delivery schedules;\n\n•integration of new suppliers and contract manufacturers creating more complexity in managing multiple suppliers with variations in production planning, execution, and logistics;",
+              "score": 0.693,
+              "chunk_id": 2905,
+              "ticker": "NVDA",
+              "fiscal_year": 2025,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2025-01-26",
+              "filed": "2025-02-26",
+              "accession": "0001045810-25-000023",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/"
+            },
+            {
+              "doc_id": "NVDA/FY2025/10-K_item-1A.md",
+              "title": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "text": "If we inaccurately estimate demand, or our customers change orders, as we have experienced in the past, we may not be able to reduce our supply commitments in time, at the same rate, or at all. Significant mismatches between supply and demand have varied across our market platforms, resulted in both product shortages and excess inventory, significantly harmed our financial results and could reoccur. If we underestimate demand, and our foundry partners and contract manufacturers are unable to increase production or provide sufficient supply, we may not be able to meet increased customer demand in a timely manner, or at all. Our reputation and customer relationships could be damaged and we could lose revenue and market share. Additionally, since some of our products are part of a complex data center buildout, supply constraints or availability issues with respect to any one component have",
+              "score": 0.6679,
+              "chunk_id": 2887,
+              "ticker": "NVDA",
+              "fiscal_year": 2025,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2025-01-26",
+              "filed": "2025-02-26",
+              "accession": "0001045810-25-000023",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/"
+            },
+            {
+              "doc_id": "NVDA/FY2025/10-K_item-1A.md",
+              "title": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "text": "with a failure to estimate customer demand accurately, has led and could lead to mismatches between supply and demand.\n\nWe have long manufacturing lead times and build finished products and maintain inventory in advance of anticipated demand. In periods of shortages impacting the semiconductor industry and/or limited supply or capacity in our supply chain, the lead times for certain supply may be extended. We have previously experienced and may continue to experience extended lead times of more than 12 months. To secure future supply and capacity, we have paid premiums, provided deposits, and entered into long-term supply agreements and capacity commitments, which have increased our product costs and this may continue. We may still be unable to secure sufficient commitments for capacity to address our business needs.",
+              "score": 0.6675,
+              "chunk_id": 2886,
+              "ticker": "NVDA",
+              "fiscal_year": 2025,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2025-01-26",
+              "filed": "2025-02-26",
+              "accession": "0001045810-25-000023",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/"
+            }
+          ]
+        },
+        {
+          "id": "nv2024",
+          "rank": null,
+          "error": "wrong_passage",
+          "hits": [
+            {
+              "doc_id": "NVDA/FY2024/10-K_item-1A.md",
+              "title": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "text": "During the third quarter of fiscal year 2023, the USG announced export restrictions and export licensing requirements targeting China’s semiconductor and supercomputing industries. These restrictions impact exports of certain chips, as well as software, hardware, equipment and technology used to develop, produce and manufacture certain chips to China (including Hong Kong and Macau) and Russia, and specifically impact our A100 and H100 integrated circuits, DGX or any other systems or boards which incorporate A100 or H100 integrated circuits. The licensing requirements also apply to any future NVIDIA integrated circuit achieving certain peak performance and chip-to-chip I/O performance thresholds, as well as any system or board that includes those circuits. There are also now licensing requirements to export a wide array of products, including networking products, destined for certain end",
+              "score": 0.6763,
+              "chunk_id": 2649,
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2024-01-28",
+              "filed": "2024-02-21",
+              "accession": "0001045810-24-000029",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/"
+            },
+            {
+              "doc_id": "NVDA/FY2024/10-K_item-1A.md",
+              "title": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "text": "example by imposing license conditions on the use of products to be exported to certain countries, or by requiring chip tracking and throttling mechanisms that would disable or impair GPUs if certain system or use conditions are detected. The USG has already imposed export controls restricting certain gaming GPUs, and if the USG expands such controls to restrict additional gaming products, it may disrupt a significant portion of our supply and distribution chain and negatively impact sales of such products to markets outside China, including the U.S. and Europe. Export controls may disrupt our supply and distribution chain for a substantial portion of our products, which are warehoused in and distributed from Hong Kong. Export controls restricting our ability to sell datacenter GPUs may also negatively impact demand for our networking products used in servers containing our GPUs. The USG",
+              "score": 0.6544,
+              "chunk_id": 2658,
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2024-01-28",
+              "filed": "2024-02-21",
+              "accession": "0001045810-24-000029",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/"
+            },
+            {
+              "doc_id": "NVDA/FY2024/10-K_item-1A.md",
+              "title": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "text": "parties.\n\nIf we underestimate our customers' future demand for our products, our foundry partners may not have adequate lead-time or capacity to increase production and we may not be able to obtain sufficient inventory to fill orders on a timely basis. Even if we are able to increase supply to meet customer demand, we may not be able to do so in a timely manner, or our contract manufacturers may experience supply constraints. If we cannot procure sufficient supply to meet demand or otherwise fail to fulfill our customers’ orders on a timely basis, or at all, our customer relationships could be damaged, we could lose revenue and market share and our reputation could be harmed. Additionally, since some of our products are part of a complex data center buildout, supply constraints or availability issues with respect to any one component have had and may have a broader revenue impact.",
+              "score": 0.6497,
+              "chunk_id": 2554,
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2024-01-28",
+              "filed": "2024-02-21",
+              "accession": "0001045810-24-000029",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/"
+            },
+            {
+              "doc_id": "NVDA/FY2024/10-K_item-1A.md",
+              "title": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "text": "over product quantity and quality, manufacturing yields, and product delivery schedules and could harm our business.\n\nWe depend on foundries to manufacture our semiconductor wafers using their fabrication equipment and techniques. We do not assemble, test, or package our products, but instead contract with independent subcontractors. These subcontractors assist with procuring components used in our systems, boards, and products. We face several risks which have adversely affected or could adversely affect our ability to meet customer demand and scale our supply chain, negatively impact longer-term demand for our products and services, and adversely affect our business operations, gross margin, revenue and/or financial results, including:",
+              "score": 0.6462,
+              "chunk_id": 2565,
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2024-01-28",
+              "filed": "2024-02-21",
+              "accession": "0001045810-24-000029",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/"
+            },
+            {
+              "doc_id": "NVDA/FY2024/10-K_item-1A.md",
+              "title": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "text": "GPUs may also negatively impact demand for our networking products used in servers containing our GPUs. The USG may also impose export controls on our networking products, such as high-speed network interconnects, to limit the ability of downstream parties to create large clusters for frontier model training. Any new control that impacts a wider range of our products would likely have a disproportionate impact on NVIDIA and may disadvantage us against certain of our competitors that sell chips that are outside the scope of such control. Excessive or shifting export controls have already and may in the future encourage customers outside China and other impacted regions to “design-out” certain U.S. semiconductors from their products to reduce the compliance burden and risk, and to ensure that they are able to serve markets worldwide. Excessive or shifting export controls have already",
+              "score": 0.6456,
+              "chunk_id": 2659,
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2024-01-28",
+              "filed": "2024-02-21",
+              "accession": "0001045810-24-000029",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/"
+            }
+          ]
+        },
+        {
+          "id": "nv2023",
+          "rank": null,
+          "error": "wrong_passage",
+          "hits": [
+            {
+              "doc_id": "NVDA/FY2023/10-K_item-1A.md",
+              "title": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "text": "Our hardware and software product offerings are complex and they have in the past and may in the future contain defects or security vulnerabilities, or experience failures or unsatisfactory performance due to any number of issues in design, fabrication, packaging, materials and/or use within a system. These risks may increase as our products are introduced into new devices, markets, technologies and applications or as new versions are released. These risks further increase when we rely on partners to supply and manufacture components that are used in our products, as these arrangements reduce our direct control over production. Although arrangements with component providers may contain provisions for product defect expense reimbursement, we generally remain responsible to the customer for warranty product defects that may occur from time to time. Some failures in our products or services",
+              "score": 0.6329,
+              "chunk_id": 2255,
+              "ticker": "NVDA",
+              "fiscal_year": 2023,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2023-01-29",
+              "filed": "2023-02-24",
+              "accession": "0001045810-23-000017",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/"
+            },
+            {
+              "doc_id": "NVDA/FY2023/10-K_item-1A.md",
+              "title": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "text": "Risks Related to Demand, Supply and Manufacturing\n\nFailure to estimate customer demand properly has led and could lead to mismatches between supply and demand.\n\nWe use third parties to manufacture and assemble our products, and we have had and may in the future have long manufacturing lead times. We are not provided guaranteed wafer, component and capacity supply, and our supply deliveries and production may be non-linear within a quarter or year. If our estimates of customer demand are ultimately inaccurate, as we have experienced from time to time, there could be a significant mismatch between supply and demand. This mismatch has resulted in both product shortages and excess inventory, has varied across our market platforms, and has significantly harmed our financial results.",
+              "score": 0.6319,
+              "chunk_id": 2232,
+              "ticker": "NVDA",
+              "fiscal_year": 2023,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2023-01-29",
+              "filed": "2023-02-24",
+              "accession": "0001045810-23-000017",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/"
+            },
+            {
+              "doc_id": "NVDA/FY2023/10-K_item-1A.md",
+              "title": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "text": "are acquiring; and\n\n•impairment of relationships with, or loss of our or our target’s employees, vendors and customers.\n\nFor example, when integrating acquisition target systems into our own, we have experienced and may continue to experience challenges including lengthy and costly systems integration, delays in purchasing and shipping products, difficulties with system integration via electronic data interchange and other processes with our key suppliers and customers, and training and change management needs of integration personnel. These challenges have impacted our results of operations and may continue to do so in the future.\n\nWe receive a significant amount of our revenue from a limited number of customers and our revenue could be adversely affected if we lose or are prevented from selling to any of these customers.",
+              "score": 0.6271,
+              "chunk_id": 2295,
+              "ticker": "NVDA",
+              "fiscal_year": 2023,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2023-01-29",
+              "filed": "2023-02-24",
+              "accession": "0001045810-23-000017",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/"
+            },
+            {
+              "doc_id": "NVDA/FY2023/10-K_item-1A.md",
+              "title": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "text": "mining; or\n\n•government actions or changes in governmental policies, such as increased restrictions on gaming usage.\n\nOur supply, which includes inventory on hand, purchase obligations and prepaid supply agreements, has grown significantly due to current supply chain conditions, complexity of our products, and recent reductions in demand. At the end of fiscal year 2023, purchase obligations and prepaid supply agreements represented more than half of our total supply. We may incur inventory provisions if our inventory or supply commitments are misaligned with demand for our products.",
+              "score": 0.6243,
+              "chunk_id": 2237,
+              "ticker": "NVDA",
+              "fiscal_year": 2023,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2023-01-29",
+              "filed": "2023-02-24",
+              "accession": "0001045810-23-000017",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/"
+            },
+            {
+              "doc_id": "NVDA/FY2023/10-K_item-1A.md",
+              "title": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "text": "suppliers failing to supply high quality products and/or making changes to their products without our qualification;\n\n•delays in product shipments, shortages, a decrease in product quality and/or higher expenses in the event our subcontractors or foundries prioritize our competitors’ or other customers’ orders over ours;\n\n•requirements to place orders that are not cancellable upon changes in demand or requirements to prepay for supply in advance;\n\n•low manufacturing yields resulting from a failure in our product design or a foundry’s proprietary process technology; and\n\n•disruptions in manufacturing, assembly and other processes due to closures related to heat waves or other natural disasters and electricity conservation efforts.",
+              "score": 0.6242,
+              "chunk_id": 2253,
+              "ticker": "NVDA",
+              "fiscal_year": 2023,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2023-01-29",
+              "filed": "2023-02-24",
+              "accession": "0001045810-23-000017",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/"
+            }
+          ]
+        }
+      ]
+    },
+    "hybrid": {
+      "summary": {
+        "hit@1": 0.3333333333333333,
+        "hit@3": 0.6666666666666666,
+        "hit@5": 0.6666666666666666,
+        "mrr@5": 0.5
+      },
+      "cases": [
+        {
+          "id": "nv2025",
+          "rank": 1,
+          "error": null,
+          "hits": [
+            {
+              "doc_id": "NVDA/FY2025/10-K_item-1A.md",
+              "title": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "text": "process technologies such as advanced process node technologies and memory designs needed to manufacture our products;\n\n•failure by our suppliers to comply with our policies and expectations and emerging regulatory requirements;\n\n•limited number and geographic concentration of global suppliers, foundries, contract manufacturers, assembly and test providers and memory manufacturers;\n\n•loss of a supplier and additional expense and/or production delays as a result of qualifying a new foundry or subcontractor and commencing volume production or testing in the event of a loss, addition or change of a supplier;\n\n•lack of direct control over product quantity, quality, and delivery schedules;\n\n•integration of new suppliers and contract manufacturers creating more complexity in managing multiple suppliers with variations in production planning, execution, and logistics;",
+              "score": 0.0315,
+              "chunk_id": 2905,
+              "ticker": "NVDA",
+              "fiscal_year": 2025,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2025-01-26",
+              "filed": "2025-02-26",
+              "accession": "0001045810-25-000023",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/"
+            },
+            {
+              "doc_id": "NVDA/FY2025/10-K_item-1A.md",
+              "title": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "text": "more complexity in managing multiple suppliers with variations in production planning, execution, and logistics;\n\n•suppliers or their suppliers failing to provide high quality products and/or making changes to their products without our qualification;\n\n•delays in product shipments, shortages, a decrease in product quality and/or higher expenses in the event our subcontractors or foundries prioritize our competitors’ or other customers’ orders over ours;\n\n•requirements to place orders that are not cancellable upon changes in demand or requirements to prepay for supply in advance;\n\n•low manufacturing yields resulting from issues in our product design or a foundry’s proprietary process technology;\n\n•suppliers extending lead times and/or increasing costs during shortages; and",
+              "score": 0.0313,
+              "chunk_id": 2906,
+              "ticker": "NVDA",
+              "fiscal_year": 2025,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2025-01-26",
+              "filed": "2025-02-26",
+              "accession": "0001045810-25-000023",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/"
+            },
+            {
+              "doc_id": "NVDA/FY2025/10-K_item-1A.md",
+              "title": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "text": "impact on us.\n\nWe continue to increase our supply and capacity purchases with existing and new suppliers to support our demand projections and increasing complexity of our data center products. With these additions, we have also entered and may continue to enter into prepaid manufacturing and capacity agreements to supply both current and future products. The increased purchase volumes and integration of new suppliers and contract manufacturers into our supply chain creates more complexity in managing multiple suppliers with variations in production planning, execution and logistics. Our expanding product portfolio and varying component compatibility and quality may lead to increased inventory levels. We have incurred and may in the future incur inventory provisions or impairments if our inventory or supply or capacity commitments exceed demand for our products or demand declines.",
+              "score": 0.029,
+              "chunk_id": 2894,
+              "ticker": "NVDA",
+              "fiscal_year": 2025,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2025-01-26",
+              "filed": "2025-02-26",
+              "accession": "0001045810-25-000023",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/"
+            },
+            {
+              "doc_id": "NVDA/FY2025/10-K_item-1A.md",
+              "title": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "text": "and Markets\n\n•Failure to meet the evolving needs of our industry and markets may adversely impact our financial results.\n\n•Competition could adversely impact our market share and financial results.\n\nRisks Related to Demand, Supply, and Manufacturing\n\n•Long manufacturing lead times and uncertain supply and component availability, combined with a failure to estimate customer demand accurately has led and could lead to mismatches between supply and demand.\n\n•Dependency on third-party suppliers and their technology to manufacture, assemble, test, or package our products reduces our control over product quantity and quality, manufacturing yields, and product delivery schedules and could harm our business.\n\n•Defects in our products have caused and could cause us to incur significant expenses to remediate and could damage our business.\n\nRisks Related to Our Global Operating Business",
+              "score": 0.0285,
+              "chunk_id": 2871,
+              "ticker": "NVDA",
+              "fiscal_year": 2025,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2025-01-26",
+              "filed": "2025-02-26",
+              "accession": "0001045810-25-000023",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/"
+            },
+            {
+              "doc_id": "NVDA/FY2025/10-K_item-1A.md",
+              "title": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2025 10-K Item 1A: Risk Factors",
+              "text": "Dependency on third-party suppliers and their technology to manufacture, assemble, test, or package our products reduces our control over product quantity and quality, manufacturing yields, and product delivery schedules and could harm our business.\n\nWe depend on foundries to manufacture our semiconductor wafers using their fabrication equipment and techniques. We do not assemble, test, or package our products, but instead contract with independent subcontractors. These subcontractors assist with procuring components used in our systems, boards, and products. We face risks which have adversely affected or could adversely affect our ability to meet customer demand and scale our supply chain, negatively impact longer-term demand for our products and services, and adversely affect our business operations, gross margin, revenue and/or financial results, including:",
+              "score": 0.0282,
+              "chunk_id": 2903,
+              "ticker": "NVDA",
+              "fiscal_year": 2025,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2025-01-26",
+              "filed": "2025-02-26",
+              "accession": "0001045810-25-000023",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/"
+            }
+          ]
+        },
+        {
+          "id": "nv2024",
+          "rank": null,
+          "error": "wrong_passage",
+          "hits": [
+            {
+              "doc_id": "NVDA/FY2024/10-K_item-1A.md",
+              "title": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "text": "During the third quarter of fiscal year 2023, the USG announced export restrictions and export licensing requirements targeting China’s semiconductor and supercomputing industries. These restrictions impact exports of certain chips, as well as software, hardware, equipment and technology used to develop, produce and manufacture certain chips to China (including Hong Kong and Macau) and Russia, and specifically impact our A100 and H100 integrated circuits, DGX or any other systems or boards which incorporate A100 or H100 integrated circuits. The licensing requirements also apply to any future NVIDIA integrated circuit achieving certain peak performance and chip-to-chip I/O performance thresholds, as well as any system or board that includes those circuits. There are also now licensing requirements to export a wide array of products, including networking products, destined for certain end",
+              "score": 0.0328,
+              "chunk_id": 2649,
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2024-01-28",
+              "filed": "2024-02-21",
+              "accession": "0001045810-24-000029",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/"
+            },
+            {
+              "doc_id": "NVDA/FY2024/10-K_item-1A.md",
+              "title": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "text": "example by imposing license conditions on the use of products to be exported to certain countries, or by requiring chip tracking and throttling mechanisms that would disable or impair GPUs if certain system or use conditions are detected. The USG has already imposed export controls restricting certain gaming GPUs, and if the USG expands such controls to restrict additional gaming products, it may disrupt a significant portion of our supply and distribution chain and negatively impact sales of such products to markets outside China, including the U.S. and Europe. Export controls may disrupt our supply and distribution chain for a substantial portion of our products, which are warehoused in and distributed from Hong Kong. Export controls restricting our ability to sell datacenter GPUs may also negatively impact demand for our networking products used in servers containing our GPUs. The USG",
+              "score": 0.0323,
+              "chunk_id": 2658,
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2024-01-28",
+              "filed": "2024-02-21",
+              "accession": "0001045810-24-000029",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/"
+            },
+            {
+              "doc_id": "NVDA/FY2024/10-K_item-1A.md",
+              "title": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "text": "parties.\n\nIf we underestimate our customers' future demand for our products, our foundry partners may not have adequate lead-time or capacity to increase production and we may not be able to obtain sufficient inventory to fill orders on a timely basis. Even if we are able to increase supply to meet customer demand, we may not be able to do so in a timely manner, or our contract manufacturers may experience supply constraints. If we cannot procure sufficient supply to meet demand or otherwise fail to fulfill our customers’ orders on a timely basis, or at all, our customer relationships could be damaged, we could lose revenue and market share and our reputation could be harmed. Additionally, since some of our products are part of a complex data center buildout, supply constraints or availability issues with respect to any one component have had and may have a broader revenue impact.",
+              "score": 0.031,
+              "chunk_id": 2554,
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2024-01-28",
+              "filed": "2024-02-21",
+              "accession": "0001045810-24-000029",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/"
+            },
+            {
+              "doc_id": "NVDA/FY2024/10-K_item-1A.md",
+              "title": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "text": "GPUs may also negatively impact demand for our networking products used in servers containing our GPUs. The USG may also impose export controls on our networking products, such as high-speed network interconnects, to limit the ability of downstream parties to create large clusters for frontier model training. Any new control that impacts a wider range of our products would likely have a disproportionate impact on NVIDIA and may disadvantage us against certain of our competitors that sell chips that are outside the scope of such control. Excessive or shifting export controls have already and may in the future encourage customers outside China and other impacted regions to “design-out” certain U.S. semiconductors from their products to reduce the compliance burden and risk, and to ensure that they are able to serve markets worldwide. Excessive or shifting export controls have already",
+              "score": 0.0301,
+              "chunk_id": 2659,
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2024-01-28",
+              "filed": "2024-02-21",
+              "accession": "0001045810-24-000029",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/"
+            },
+            {
+              "doc_id": "NVDA/FY2024/10-K_item-1A.md",
+              "title": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2024 10-K Item 1A: Risk Factors",
+              "text": "We may commence legal proceedings to protect our IP rights, which may increase our operating expenses. We could be subject to countersuits as a result. If infringement claims are made against us or our products are found to infringe a third party’s IP, we or one of our indemnitees may have to seek a license to the third party’s IP rights. If we or one of our indemnitees is unable to obtain such a license on acceptable terms or at all, we could be subject to substantial liabilities or have to suspend or discontinue the manufacture and sale of one or more of our products. We may also have to make royalty or other payments or cross license our technology. If these arrangements are not concluded on commercially reasonable terms, our business could be negatively impacted. Furthermore, the indemnification of a customer or other indemnitee may increase our operating expenses and negatively",
+              "score": 0.0295,
+              "chunk_id": 2670,
+              "ticker": "NVDA",
+              "fiscal_year": 2024,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2024-01-28",
+              "filed": "2024-02-21",
+              "accession": "0001045810-24-000029",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/"
+            }
+          ]
+        },
+        {
+          "id": "nv2023",
+          "rank": 2,
+          "error": null,
+          "hits": [
+            {
+              "doc_id": "NVDA/FY2023/10-K_item-1A.md",
+              "title": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "text": "Risks Related to Demand, Supply and Manufacturing\n\nFailure to estimate customer demand properly has led and could lead to mismatches between supply and demand.\n\nWe use third parties to manufacture and assemble our products, and we have had and may in the future have long manufacturing lead times. We are not provided guaranteed wafer, component and capacity supply, and our supply deliveries and production may be non-linear within a quarter or year. If our estimates of customer demand are ultimately inaccurate, as we have experienced from time to time, there could be a significant mismatch between supply and demand. This mismatch has resulted in both product shortages and excess inventory, has varied across our market platforms, and has significantly harmed our financial results.",
+              "score": 0.0313,
+              "chunk_id": 2232,
+              "ticker": "NVDA",
+              "fiscal_year": 2023,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2023-01-29",
+              "filed": "2023-02-24",
+              "accession": "0001045810-23-000017",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/"
+            },
+            {
+              "doc_id": "NVDA/FY2023/10-K_item-1A.md",
+              "title": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "text": "24\n\nTable of Contents\n\nunexpected costs to achieve such a goal. We may also experience contractual disputes due to supply chain delays arising from climate change-related disruptions, which could result in increased litigation and costs.\n\nWe also face risks related to business trends that may be influenced by climate change concerns. We may face decreased demand for computationally powerful but energy intensive products, such as our GPUs, despite their energy efficient design and operation, and/or increased consumer or customer expectations around the energy efficiency of our products, could negatively impact our business.\n\nWe may not be able to realize the potential benefits of business investments or acquisitions, and we may not be able to successfully integrate acquisition targets, which could hurt our ability to grow our business, develop new products or sell our products.",
+              "score": 0.0306,
+              "chunk_id": 2288,
+              "ticker": "NVDA",
+              "fiscal_year": 2023,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2023-01-29",
+              "filed": "2023-02-24",
+              "accession": "0001045810-23-000017",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/"
+            },
+            {
+              "doc_id": "NVDA/FY2023/10-K_item-1A.md",
+              "title": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "text": "Demand for our products is based on many factors in addition to the lead times described above that have caused and/or could in the future cause us to either underestimate or overestimate our customers’ future demand for our products, or otherwise cause a mismatch between supply and demand for our products and impact the timing and volume of our revenue, including:\n\n•competing technologies and competitor product releases and announcements;\n\n•changes in business and economic conditions resulting in decreased end demand;\n\n•sudden or sustained government lockdowns or actions to control case spread of COVID-19 or other global or local health issues;\n\n•rapidly changing technology or customer requirements;\n\n•time to market;\n\n18\n\nTable of Contents\n\n•new product introductions and transitions resulting in less demand for existing products;\n\n•new or unexpected end use cases;",
+              "score": 0.0286,
+              "chunk_id": 2235,
+              "ticker": "NVDA",
+              "fiscal_year": 2023,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2023-01-29",
+              "filed": "2023-02-24",
+              "accession": "0001045810-23-000017",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/"
+            },
+            {
+              "doc_id": "NVDA/FY2023/10-K_item-1A.md",
+              "title": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "text": "Additionally, we depend on developers and other third parties to build accelerated computing applications that leverage our platforms. We also rely on third-party content providers and publishers to make their content available on our platforms such as GeForce NOW. Failure by developers to build applications that leverage our platforms, or failure by third-party content providers or publishers to make their content available on reasonable terms or at all for use by our customers or end users on our platforms, could adversely affect customer demand.\n\nDependency on third-party suppliers and their technology to manufacture, assemble, test, package or design our products reduces our control over product quantity and quality, manufacturing yields, development, enhancement and product delivery schedules and could harm our business.",
+              "score": 0.0281,
+              "chunk_id": 2249,
+              "ticker": "NVDA",
+              "fiscal_year": 2023,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2023-01-29",
+              "filed": "2023-02-24",
+              "accession": "0001045810-23-000017",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/"
+            },
+            {
+              "doc_id": "NVDA/FY2023/10-K_item-1A.md",
+              "title": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "section": "NVDA FY2023 10-K Item 1A: Risk Factors",
+              "text": "Any such defect may cause us to incur significant warranty, support and repair or replacement costs as part of a product recall or otherwise, write-off the value of related inventory, and divert the attention of our engineering and management personnel from our product development efforts to find and correct the issue. Our efforts to remedy these issues may not be timely or satisfactory to our customers. An error or defect in new products, releases, or related software drivers after commencement of commercial shipments could result in failure to achieve market acceptance, loss of design wins, temporary or permanent withdrawal from a product or market, and harm to our relationships with existing and prospective customers and partners and consumers’ perceptions of our brand, which would in turn negatively impact our business operations, gross margin, revenue and/or financial results. We",
+              "score": 0.0269,
+              "chunk_id": 2257,
+              "ticker": "NVDA",
+              "fiscal_year": 2023,
+              "form": "10-K",
+              "item": "1A",
+              "period_end": "2023-01-29",
+              "filed": "2023-02-24",
+              "accession": "0001045810-23-000017",
+              "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "nv2025",
+      "split": "dev",
+      "question": "How could coordinating many suppliers complicate production?",
+      "doc_id": "NVDA/FY2025/10-K_item-1A.md",
+      "anchor": "multiple suppliers with variations in production planning",
+      "filters": {
+        "ticker": [
+          "NVDA"
+        ],
+        "item": [
+          "1A"
+        ],
+        "fiscal_year": [
+          2025
+        ]
+      }
+    },
+    {
+      "id": "nv2024",
+      "split": "dev",
+      "question": "What if chip manufacturers give other customers priority?",
+      "doc_id": "NVDA/FY2024/10-K_item-1A.md",
+      "anchor": "foundries prioritize our competitors",
+      "filters": {
+        "ticker": [
+          "NVDA"
+        ],
+        "item": [
+          "1A"
+        ],
+        "fiscal_year": [
+          2024
+        ]
+      }
+    },
+    {
+      "id": "nv2023",
+      "split": "dev",
+      "question": "What could cause delivery disputes?",
+      "doc_id": "NVDA/FY2023/10-K_item-1A.md",
+      "anchor": "supply chain delays arising from climate change",
+      "filters": {
+        "ticker": [
+          "NVDA"
+        ],
+        "item": [
+          "1A"
+        ],
+        "fiscal_year": [
+          2023
+        ]
+      }
+    }
+  ],
+  "index": {
+    "documents": 36,
+    "chunks": 3122,
+    "embedder": "fastembed:BAAI/bge-small-en-v1.5|384"
+  },
+  "database": "datascout_experiment_v2.db"
+}

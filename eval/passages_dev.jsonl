@@ -1,0 +1,3 @@
+{"id":"nv2025","split":"dev","question":"How could coordinating many suppliers complicate production?","doc_id":"NVDA/FY2025/10-K_item-1A.md","anchor":"multiple suppliers with variations in production planning","filters":{"ticker":["NVDA"],"item":["1A"],"fiscal_year":[2025]}}
+{"id":"nv2024","split":"dev","question":"What if chip manufacturers give other customers priority?","doc_id":"NVDA/FY2024/10-K_item-1A.md","anchor":"foundries prioritize our competitors","filters":{"ticker":["NVDA"],"item":["1A"],"fiscal_year":[2024]}}
+{"id":"nv2023","split":"dev","question":"What could cause delivery disputes?","doc_id":"NVDA/FY2023/10-K_item-1A.md","anchor":"supply chain delays arising from climate change","filters":{"ticker":["NVDA"],"item":["1A"],"fiscal_year":[2023]}}

@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "datascout"
+version = "0.1.0"
+description = "Agentic RAG over your documents: incremental ingestion, hybrid retrieval, evals, an MCP server, and a Claude tool-use agent."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.50",
+    "mcp>=2.0,<3",          # NOTE: mcp 2.x renamed FastMCP -> MCPServer
+    "numpy>=1.26",
+    "httpx>=0.27",
+    "python-dotenv>=1.0",
+    "groq",
+]
+
+[project.optional-dependencies]
+local-embeddings = ["fastembed>=0.3"]   # free, local, no API key
+pdf = ["pypdf>=4"]
+dev = ["pytest>=8", "pytest-asyncio>=0.23", "pypdf>=4", "reportlab>=4"]
+
+[project.scripts]
+datascout = "datascout.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
