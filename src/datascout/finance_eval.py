@@ -69,23 +69,76 @@ def question_checks(row: dict, verified: dict, answer: str, trace: list[dict]) -
             "abstain": abst, "gold_entity": entity}
 
 
-async def run_agent_eval(rows: list[dict], verified: dict, session: Any, judge: tuple[Any, str] | None = None) -> list[dict]:
-    out = []
-    for index, row in enumerate(rows, start=1):
+async def run_agent_eval(
+    rows: list[dict],
+    verified: dict,
+    session: Any,
+    judge: tuple[Any, str] | None = None,
+    *,
+    initial_results: list[dict] | None = None,
+    on_question_complete=None,
+) -> list[dict]:
+
+    out = list(initial_results or [])
+    completed = len(out)
+
+    if completed:
+        print(
+            f"Restored {completed}/{len(rows)} questions "
+            "from checkpoint.",
+            flush=True,
+        )
+
+    for index, row in enumerate(
+        rows[completed:],
+        start=completed + 1,
+    ):
 
         print(
             f"Evaluating question {index}/{len(rows)}",
-            flush=True
+            flush=True,
         )
-        session.reset()                                            # every question starts from a blank conversation
+
+        session.reset()
+
         res = await session.ask(row["question"])
-        rec = {"id": row["id"], "category": row["category"], "split": row["split"], "question": row["question"],
-               "answer": res.answer, "status": res.status, "steps": res.steps, "tokens_in": res.input_tokens,
-               "tokens_out": res.output_tokens, "latency_s": round(res.latency_s, 2), "trace": res.trace,
-               **question_checks(row, verified, res.answer, res.trace)}
-        if judge and row.get("expected", {}).get("text_citation"):
-            rec["judge"] = await judge_support(judge[0], judge[1], res.answer, evidence(res.trace)[2])
+
+        rec = {
+            "id": row["id"],
+            "category": row["category"],
+            "split": row["split"],
+            "question": row["question"],
+            "answer": res.answer,
+            "status": res.status,
+            "steps": res.steps,
+            "tokens_in": res.input_tokens,
+            "tokens_out": res.output_tokens,
+            "latency_s": round(res.latency_s, 2),
+            "trace": res.trace,
+            **question_checks(
+                row,
+                verified,
+                res.answer,
+                res.trace,
+            ),
+        }
+
+        if judge and row.get(
+            "expected", {}
+        ).get("text_citation"):
+
+            rec["judge"] = await judge_support(
+                judge[0],
+                judge[1],
+                res.answer,
+                evidence(res.trace)[2],
+            )
+
         out.append(rec)
+
+        if on_question_complete is not None:
+            on_question_complete(out)
+
     return out
 
 

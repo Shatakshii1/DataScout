@@ -277,6 +277,48 @@ def cmd_fin_eval(a: argparse.Namespace) -> None:
     )
 
     metadata["judge_enabled"] = a.judge
+    from .checkpoints import (
+        load_checkpoint,
+        save_checkpoint,
+    )
+
+    initial_results = []
+    checkpoint_path = None
+
+    if a.resume is not None and a.split != "dev":
+        sys.exit("Resume is restricted to development runs.")
+
+    if a.split == "dev":
+
+        checkpoint_path = Path(a.runs_dir) / (
+            metadata["run_id"] + ".checkpoint.json"
+        )
+
+        if a.resume is not None:
+
+            try:
+                initial_results = load_checkpoint(
+                    a.resume,
+                    metadata,
+                    rows,
+                )
+
+            except (ValueError, OSError, KeyError) as exc:
+                sys.exit(f"Resume failed: {exc}")
+
+            metadata["resumed_from"] = a.resume.name
+            metadata["restored_questions"] = len(initial_results)
+
+        print(f"Checkpoint: {checkpoint_path}")
+
+    def checkpoint_progress(results):
+
+        if checkpoint_path is not None:
+            save_checkpoint(
+                checkpoint_path,
+                metadata,
+                results,
+            )
 
     metadata_path = save_metadata(
         metadata,
@@ -296,8 +338,18 @@ def cmd_fin_eval(a: argparse.Namespace) -> None:
         async with AgentSession() as agent:
             if a.judge:
                 judge = (agent._llm, agent.settings.model)
-            return await run_agent_eval(rows, verified, agent, judge)
-
+            return await run_agent_eval(
+                rows,
+                verified,
+                agent,
+                judge,
+                initial_results=initial_results,
+                on_question_complete=(
+                    checkpoint_progress
+                    if a.split == "dev"
+                    else None
+                ),
+            )
     started = time.perf_counter()
 
     try:
@@ -305,7 +357,21 @@ def cmd_fin_eval(a: argparse.Namespace) -> None:
         summary = summarize(results)
 
     except (Exception, KeyboardInterrupt) as exc:
-        metadata["status"] = "failed"
+        metadata["status"] = (
+            "interrupted"
+            if isinstance(exc, KeyboardInterrupt)
+            else "failed"
+        )
+
+        if (
+            checkpoint_path is not None
+            and checkpoint_path.exists()
+        ):
+            metadata["checkpoint"] = checkpoint_path.name
+
+            print(
+                f"\nProgress saved to {checkpoint_path}"
+            )
         metadata["error_type"] = type(exc).__name__
         metadata["duration_seconds"] = round(
             time.perf_counter() - started, 3
@@ -411,6 +477,12 @@ def _add_fin_parsers(sub) -> None:
     s.add_argument("--skip-agent", action="store_true")
     s.add_argument("--judge", action="store_true", help="also LLM-judge whether cited evidence supports claims (extra API calls)")
     s.add_argument("--runs-dir", default="eval/runs")
+    s.add_argument(
+        "--resume",
+        type=Path,
+        default=None,
+        help="Resume a development evaluation from a checkpoint.",
+    )
     s.add_argument(
         "--trial",
         type=int,
