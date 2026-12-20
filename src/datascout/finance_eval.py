@@ -115,6 +115,27 @@ async def run_agent_eval(
             "tokens_out": res.output_tokens,
             "latency_s": round(res.latency_s, 2),
             "trace": res.trace,
+            "citation_validation": getattr(
+                res, "citation_validation", {}
+            ),
+            "correction_attempted": getattr(
+                res, "correction_attempted", False
+            ),
+            "correction_succeeded": getattr(
+                res, "correction_succeeded", False
+            ),
+            "correction_input_tokens": getattr(
+                res, "correction_input_tokens", 0
+            ),
+            "correction_output_tokens": getattr(
+                res, "correction_output_tokens", 0
+            ),
+            "correction_latency_s": getattr(
+                res, "correction_latency_s", 0.0
+            ),
+            "original_answer": getattr(
+                res, "original_answer", None
+            ),
             **question_checks(
                 row,
                 verified,

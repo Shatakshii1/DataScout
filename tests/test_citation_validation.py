@@ -1,0 +1,281 @@
+import json
+from types import SimpleNamespace as NS
+
+import pytest
+
+from datascout.agent import (
+    AgentSession,
+    validate_citations,
+)
+
+
+FINANCIAL_CITATION = (
+    "(SEC XBRL, accession 0001045810-26-000021)"
+)
+
+FILING_CITATION = "[NVDA FY2025 10-K Item 1A]"
+
+
+def financial_trace():
+    return [{
+        "name": "get_financial_metric",
+        "input": {
+            "ticker": "NVDA",
+            "metric": "revenue",
+        },
+        "is_error": False,
+        "output": json.dumps({
+            "rows": [{
+                "value": 130500000000,
+                "fiscal_year": 2025,
+                "source": {
+                    "accession": "0001045810-26-000021"
+                },
+                "citation": FINANCIAL_CITATION,
+            }]
+        }),
+    }]
+
+
+def filing_trace():
+    return [{
+        "name": "search_filings",
+        "input": {},
+        "is_error": False,
+        "output": json.dumps([{
+            "ticker": "NVDA",
+            "fiscal_year": 2025,
+            "form": "10-K",
+            "item": "1A",
+            "text": "Supply chain disruptions may affect production.",
+            "citation": FILING_CITATION,
+        }]),
+    }]
+
+
+def test_valid_financial_citation():
+    result = validate_citations(
+        f"Revenue was $130.5 billion. {FINANCIAL_CITATION}",
+        financial_trace(),
+    )
+
+    assert result["valid"]
+    assert result["applicable"]
+
+
+def test_missing_financial_citation():
+    result = validate_citations(
+        "Revenue was $130.5 billion.",
+        financial_trace(),
+    )
+
+    assert not result["valid"]
+    assert "missing_financial_citation" in result["errors"]
+
+
+def test_fabricated_accession():
+    result = validate_citations(
+        "Revenue was $130.5 billion. "
+        "(SEC XBRL, accession 0000000000-25-000999)",
+        financial_trace(),
+    )
+
+    assert not result["valid"]
+    assert "unsupported_accession" in result["errors"]
+
+
+def test_valid_filing_citation():
+    result = validate_citations(
+        f"Supply chain risks exist. {FILING_CITATION}",
+        filing_trace(),
+    )
+
+    assert result["valid"]
+
+
+def test_wrong_fiscal_year():
+    result = validate_citations(
+        "Supply chain risks exist. [NVDA FY2024 10-K Item 1A]",
+        filing_trace(),
+    )
+
+    assert not result["valid"]
+    assert "unsupported_filing" in result["errors"]
+
+
+def test_internal_reference():
+    result = validate_citations(
+        "Revenue increased. 【get_financial_metric】",
+        financial_trace(),
+    )
+
+    assert not result["valid"]
+    assert "internal_reference" in result["errors"]
+
+
+def test_abstention_without_evidence():
+    result = validate_citations(
+        "The requested data is unavailable.",
+        [],
+    )
+
+    assert result["valid"]
+    assert not result["applicable"]
+
+
+def test_combined_requires_both_citations():
+    result = validate_citations(
+        f"Revenue increased. {FINANCIAL_CITATION}",
+        financial_trace() + filing_trace(),
+    )
+
+    assert not result["valid"]
+    assert "missing_filing_citation" in result["errors"]
+
+
+def test_unicode_citation():
+    result = validate_citations(
+        "Revenue increased. "
+        "(SEC XBRL, accession\u202f0001045810\u201126\u2011000021)",
+        financial_trace(),
+    )
+
+    assert result["valid"]
+
+
+class FakeLLM:
+
+    def __init__(self, answers):
+        self.answers = list(answers)
+        self.messages = self
+        self.calls = []
+
+    async def create(self, **kwargs):
+        self.calls.append(kwargs)
+        return self.answers.pop(0)
+
+
+def response(content, stop):
+    return NS(
+        content=content,
+        stop_reason=stop,
+        usage=NS(
+            input_tokens=100,
+            output_tokens=20,
+        ),
+    )
+
+
+def tool_request():
+    return response(
+        [
+            NS(
+                type="tool_use",
+                id="t1",
+                name="get_financial_metric",
+                input={
+                    "ticker": "NVDA",
+                    "metric": "revenue",
+                    "start_fiscal_year": 2025,
+                    "end_fiscal_year": 2025,
+                },
+            )
+        ],
+        "tool_use",
+    )
+
+
+def answer_response(answer):
+    return response(
+        [NS(type="text", text=answer)],
+        "end_turn",
+    )
+
+
+def build_agent(tmp_path, llm):
+    settings = NS(
+        db_path=tmp_path / "test.db",
+        model="fake-model",
+        provider="fake",
+        max_agent_steps=5,
+    )
+
+    agent = AgentSession(
+        settings=settings,
+        llm=llm,
+        enable_correction=True,
+    )
+
+    async def fake_tool(block):
+        return {
+            "type": "tool_result",
+            "tool_use_id": block.id,
+            "content": financial_trace()[0]["output"],
+            "is_error": False,
+        }
+
+    agent._run_tool = fake_tool
+
+    return agent
+
+
+@pytest.mark.asyncio
+async def test_successful_corrective_retry(tmp_path):
+    llm = FakeLLM([
+        tool_request(),
+        answer_response("Revenue was $130.5 billion."),
+        answer_response(
+            f"Revenue was $130.5 billion. {FINANCIAL_CITATION}"
+        ),
+    ])
+
+    agent = build_agent(tmp_path, llm)
+
+    result = await agent.ask("What was NVIDIA revenue?")
+
+    assert result.status == "ok"
+    assert result.correction_attempted
+    assert result.correction_succeeded
+    assert result.citation_validation["final"]["valid"]
+    assert result.input_tokens == 300
+    assert result.output_tokens == 60
+    assert result.correction_input_tokens == 100
+    assert result.correction_output_tokens == 20
+    assert len(llm.calls) == 3
+    assert llm.calls[-1]["tool_choice"] == {"type": "none"}
+
+
+@pytest.mark.asyncio
+async def test_failed_retry_stops_after_one_attempt(tmp_path):
+    llm = FakeLLM([
+        tool_request(),
+        answer_response("Revenue was $130.5 billion."),
+        answer_response("Revenue was $130.5 billion."),
+    ])
+
+    agent = build_agent(tmp_path, llm)
+
+    result = await agent.ask("What was NVIDIA revenue?")
+
+    assert result.status == "citation_failed"
+    assert result.correction_attempted
+    assert not result.correction_succeeded
+    assert len(llm.calls) == 3
+
+
+@pytest.mark.asyncio
+async def test_valid_answer_does_not_retry(tmp_path):
+    llm = FakeLLM([
+        tool_request(),
+        answer_response(
+            f"Revenue was $130.5 billion. {FINANCIAL_CITATION}"
+        ),
+    ])
+
+    agent = build_agent(tmp_path, llm)
+
+    result = await agent.ask("What was NVIDIA revenue?")
+
+    assert result.status == "ok"
+    assert not result.correction_attempted
+    assert len(llm.calls) == 2
