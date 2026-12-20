@@ -279,3 +279,81 @@ async def test_valid_answer_does_not_retry(tmp_path):
     assert result.status == "ok"
     assert not result.correction_attempted
     assert len(llm.calls) == 2
+@pytest.mark.asyncio
+async def test_reject_changed_financial_value(tmp_path):
+    llm = FakeLLM([
+        tool_request(),
+        answer_response("Revenue was $130.5 billion."),
+        answer_response(
+            f"Revenue was $135 billion. {FINANCIAL_CITATION}"
+        ),
+    ])
+
+    agent = build_agent(tmp_path, llm)
+
+    result = await agent.ask("What was NVIDIA revenue?")
+
+    assert result.correction_attempted
+    assert not result.correction_succeeded
+    assert result.status == "citation_failed"
+    assert "$130.5 billion" in result.answer
+    assert "$135 billion" not in result.answer
+
+
+@pytest.mark.asyncio
+async def test_reject_changed_financial_unit(tmp_path):
+    llm = FakeLLM([
+        tool_request(),
+        answer_response("Revenue was $130.5 billion."),
+        answer_response(
+            f"Revenue was $130.5 million. {FINANCIAL_CITATION}"
+        ),
+    ])
+
+    agent = build_agent(tmp_path, llm)
+
+    result = await agent.ask("What was NVIDIA revenue?")
+
+    assert not result.correction_succeeded
+    assert result.status == "citation_failed"
+    assert "billion" in result.answer
+
+
+@pytest.mark.asyncio
+async def test_reject_changed_fiscal_year(tmp_path):
+    llm = FakeLLM([
+        tool_request(),
+        answer_response("Revenue was $130.5 billion in FY2025."),
+        answer_response(
+            f"Revenue was $130.5 billion in FY2024. "
+            f"{FINANCIAL_CITATION}"
+        ),
+    ])
+
+    agent = build_agent(tmp_path, llm)
+
+    result = await agent.ask("What was NVIDIA revenue?")
+
+    assert not result.correction_succeeded
+    assert "FY2025" in result.answer
+
+
+@pytest.mark.asyncio
+async def test_replace_internal_reference_safely(tmp_path):
+    llm = FakeLLM([
+        tool_request(),
+        answer_response(
+            "Revenue was $130.5 billion. 【get_financial_metric】"
+        ),
+        answer_response(
+            f"Revenue was $130.5 billion. {FINANCIAL_CITATION}"
+        ),
+    ])
+
+    agent = build_agent(tmp_path, llm)
+
+    result = await agent.ask("What was NVIDIA revenue?")
+
+    assert result.correction_succeeded
+    assert result.status == "ok"
+    assert FINANCIAL_CITATION in result.answer

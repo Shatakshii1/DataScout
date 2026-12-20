@@ -483,6 +483,40 @@ def validate_citations(
         ],
     }
 
+def _without_citations(text: str) -> str:
+    """Remove recognized citations for answer comparison."""
+
+    text = _normalize_citation_text(text)
+
+    text = INTERNAL_REFERENCE_RE.sub("", text)
+
+    text = FILING_RE.sub("", text)
+
+    text = re.sub(
+        r"\(\s*SEC\s+XBRL\s*,\s*"
+        r"(?:accession\s+)?"
+        r"\d{10}-\d{2}-\d{6}\s*\)",
+        "",
+        text,
+        flags=re.IGNORECASE,
+    )
+
+    text = re.sub(r"\s+([.,;:!?])", r"\1", text)
+    text = re.sub(r"\s+", " ", text)
+
+    return text.strip()
+
+
+def preserves_answer_content(
+    original: str,
+    corrected: str,
+) -> bool:
+    """Only accept corrections that preserve answer content."""
+
+    return (
+        _without_citations(original)
+        == _without_citations(corrected)
+    )
 
 def _correction_prompt(validation: dict) -> str:
     """Generate feedback for a single corrective model request."""
@@ -502,12 +536,12 @@ def _correction_prompt(validation: dict) -> str:
         "Return the complete corrected answer.\n"
         "Copy the appropriate citation strings exactly.\n"
         "Match each citation to its corresponding claim.\n"
-        "Preserve supported financial figures and dates.\n"
-        "Do not introduce additional factual claims.\n"
+        "Preserve the original answer wording exactly.\n"
+        "Only insert or replace citation references.\n"
+        "Never change numbers, dates, units or percentages.\n"
+        "Do not rewrite or summarize the answer.\n"        "Do not introduce additional factual claims.\n"
         "Do not use tool names or JSON paths as sources.\n"
         "Do not call additional tools.\n"
-        "Remove claims that cannot be supported.\n"
-        "If the evidence is insufficient, say so."
     )
 
 
@@ -986,18 +1020,41 @@ class AgentSession:
                 candidate,
                 trace,
             )
+            content_preserved = preserves_answer_content(
+                original_answer,
+                candidate,
+            )
 
             if (
                 candidate
                 and corrected.stop_reason
                 not in {"max_tokens", "tool_use"}
+                and candidate_validation["valid"]
+                and content_preserved
             ):
 
                 answer = candidate
                 validation = candidate_validation
+                correction_succeeded = True
 
-                correction_succeeded = validation["valid"]
+            else:
+                answer = original_answer
 
+                validation = {
+                    **initial_validation,
+                    "errors": list(
+                        initial_validation["errors"]
+                    ),
+                    "content_preserved": content_preserved,
+                    "retry_errors": candidate_validation["errors"],
+                }
+
+                if not content_preserved:
+                    validation["errors"].append(
+                        "correction_changed_content"
+                    )
+
+                correction_succeeded = False
             self.messages.append({
                 "role": "assistant",
                 "content": [
