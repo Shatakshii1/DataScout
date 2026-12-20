@@ -277,6 +277,23 @@ def cmd_fin_eval(a: argparse.Namespace) -> None:
     )
 
     metadata["judge_enabled"] = a.judge
+    from .dataset_fingerprint import dataset_fingerprint
+
+    print("Computing dataset fingerprint...")
+
+    dataset = dataset_fingerprint(settings.db_path)
+
+    metadata["benchmark"]["dataset"] = dataset
+
+    print(
+        f"Dataset fingerprint: "
+        f"{dataset['sha256'][:16]}"
+    )
+
+    for table, info in dataset["tables"].items():
+        print(
+            f"  {table}: {info['rows']} rows"
+        )
     from .checkpoints import (
         load_checkpoint,
         save_checkpoint,
