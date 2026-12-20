@@ -1,0 +1,155 @@
+{
+  "run_id": "20261220-001342_dev_c876f2f7",
+  "evaluation_type": "LLM-assisted manual review",
+  "sample_size": 14,
+  "human_acceptance": 0.6428571428571429,
+  "automated_acceptance": 0.7142857142857143,
+  "agreement": 0.7857142857142857,
+  "precision": 0.8,
+  "recall": 0.8888888888888888,
+  "f1": 0.8421052631578947,
+  "cohens_kappa": 0.5116279069767442,
+  "confusion_matrix": {
+    "true_positive": 8,
+    "true_negative": 3,
+    "false_positive": 2,
+    "false_negative": 1
+  },
+  "component_scores": {
+    "numeric_correctness": {
+      "passed": 9,
+      "applicable": 9,
+      "rate": 1.0
+    },
+    "citation_validity": {
+      "passed": 11,
+      "applicable": 13,
+      "rate": 0.8461538461538461
+    },
+    "citation_support": {
+      "passed": 10,
+      "applicable": 13,
+      "rate": 0.7692307692307693
+    },
+    "completeness": {
+      "passed": 14,
+      "applicable": 14,
+      "rate": 1.0
+    },
+    "abstention": {
+      "passed": 3,
+      "applicable": 3,
+      "rate": 1.0
+    },
+    "quote_verbatim": {
+      "passed": 1,
+      "applicable": 3,
+      "rate": 0.3333333333333333
+    },
+    "overall_correctness": {
+      "passed": 9,
+      "applicable": 14,
+      "rate": 0.6428571428571429
+    }
+  },
+  "comparisons": [
+    {
+      "review_id": "R01",
+      "question_id": "q13",
+      "human_assisted": 1,
+      "automated": 0,
+      "classification": "FN"
+    },
+    {
+      "review_id": "R02",
+      "question_id": "q19",
+      "human_assisted": 1,
+      "automated": 1,
+      "classification": "TP"
+    },
+    {
+      "review_id": "R03",
+      "question_id": "q12",
+      "human_assisted": 0,
+      "automated": 1,
+      "classification": "FP"
+    },
+    {
+      "review_id": "R04",
+      "question_id": "q09",
+      "human_assisted": 0,
+      "automated": 1,
+      "classification": "FP"
+    },
+    {
+      "review_id": "R05",
+      "question_id": "q21",
+      "human_assisted": 1,
+      "automated": 1,
+      "classification": "TP"
+    },
+    {
+      "review_id": "R06",
+      "question_id": "q18",
+      "human_assisted": 1,
+      "automated": 1,
+      "classification": "TP"
+    },
+    {
+      "review_id": "R07",
+      "question_id": "q08",
+      "human_assisted": 0,
+      "automated": 0,
+      "classification": "TN"
+    },
+    {
+      "review_id": "R08",
+      "question_id": "q04",
+      "human_assisted": 1,
+      "automated": 1,
+      "classification": "TP"
+    },
+    {
+      "review_id": "R09",
+      "question_id": "q14",
+      "human_assisted": 1,
+      "automated": 1,
+      "classification": "TP"
+    },
+    {
+      "review_id": "R10",
+      "question_id": "q05",
+      "human_assisted": 1,
+      "automated": 1,
+      "classification": "TP"
+    },
+    {
+      "review_id": "R11",
+      "question_id": "q07",
+      "human_assisted": 0,
+      "automated": 0,
+      "classification": "TN"
+    },
+    {
+      "review_id": "R12",
+      "question_id": "q01",
+      "human_assisted": 1,
+      "automated": 1,
+      "classification": "TP"
+    },
+    {
+      "review_id": "R13",
+      "question_id": "q02",
+      "human_assisted": 1,
+      "automated": 1,
+      "classification": "TP"
+    },
+    {
+      "review_id": "R14",
+      "question_id": "q15",
+      "human_assisted": 0,
+      "automated": 0,
+      "classification": "TN"
+    }
+  ]
+}
