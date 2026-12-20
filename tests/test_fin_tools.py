@@ -130,3 +130,55 @@ async def test_agent_gets_numbers_from_tool_and_explanations_from_filings(params
     text_hits = json.loads(llm.calls[2]["messages"][-1]["content"][0]["content"])
     assert text_hits and text_hits[0]["ticker"] == "ACME"
     assert "do not give investment advice" in llm.calls[0]["system"] or "not give investment advice" in llm.calls[0]["system"]
+
+async def test_invalid_filing_items_are_rejected(params):
+    invalid_items = [
+        "Risk Factors",
+        "Item 1",
+        "7.1",
+    ]
+
+    for item in invalid_items:
+        result = await call(
+            params,
+            "search_filings",
+            {
+                "query": "business risks",
+                "items": [item],
+                "k": 3,
+            },
+        )
+
+        assert result.is_error
+
+
+async def test_document_search_returns_filing_citations(params):
+    result = await call(
+        params,
+        "search_documents",
+        {
+            "query": "cloud platform engineering",
+            "k": 5,
+        },
+    )
+
+    assert not result.is_error
+
+    hits = result.structured_content["result"]
+
+    assert hits
+
+    filing_hits = [
+        hit for hit in hits
+        if hit.get("ticker") and hit.get("item")
+    ]
+
+    assert filing_hits
+
+    for hit in filing_hits:
+        expected = (
+            f"[{hit['ticker']} FY{hit['fiscal_year']} "
+            f"{hit['form']} Item {hit['item']}]"
+        )
+
+        assert hit["citation"] == expected
