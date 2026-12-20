@@ -257,7 +257,39 @@ def cmd_fin_eval(a: argparse.Namespace) -> None:
 
     print(f"Provider: {settings.provider}")
     print(f"Model: {settings.model}")
-    from .agent import AgentSession
+
+    from .agent import AgentSession, SYSTEM_PROMPT
+    from .experiments import create_metadata, save_metadata
+
+    metadata = create_metadata(
+        provider=settings.provider,
+        model=settings.model,
+        prompt=SYSTEM_PROMPT,
+        questions_path=a.questions,
+        verified_path=a.verified,
+        split=a.split,
+        question_count=len(rows),
+        trial=a.trial,
+    )
+
+    metadata["code"]["source_fingerprint"] = (
+        config_fingerprint()
+    )
+
+    metadata["judge_enabled"] = a.judge
+
+    metadata_path = save_metadata(
+        metadata,
+        a.runs_dir,
+    )
+
+    print(f"Run ID: {metadata['run_id']}")
+    print(f"Trial: {a.trial}")
+    print(f"Git commit: {metadata['code']['git_commit']}")
+    print(f"Metadata: {metadata_path}")
+
+    if metadata["code"]["uncommitted_changes"]:
+        print("WARNING: Uncommitted code changes detected.")
 
     async def go():
         judge = None
@@ -266,8 +298,46 @@ def cmd_fin_eval(a: argparse.Namespace) -> None:
                 judge = (agent._llm, agent.settings.model)
             return await run_agent_eval(rows, verified, agent, judge)
 
-    results = asyncio.run(go())
-    summary = summarize(results)
+    started = time.perf_counter()
+
+    try:
+        results = asyncio.run(go())
+        summary = summarize(results)
+
+    except (Exception, KeyboardInterrupt) as exc:
+        metadata["status"] = "failed"
+        metadata["error_type"] = type(exc).__name__
+        metadata["duration_seconds"] = round(
+            time.perf_counter() - started, 3
+        )
+
+        save_metadata(metadata, a.runs_dir)
+        raise
+
+    metadata["status"] = "completed"
+
+    metadata["duration_seconds"] = round(
+        time.perf_counter() - started, 3
+    )
+
+    metadata["results"] = {
+        "questions": len(results),
+        "passed": sum(bool(r["passed"]) for r in results),
+        "strict_pass_rate": summary["overall"][0],
+        "confidence_interval": list(summary["overall"][1:]),
+        "total_input_tokens": sum(
+            r["tokens_in"] for r in results
+        ),
+        "total_output_tokens": sum(
+            r["tokens_out"] for r in results
+        ),
+        "total_tool_calls": sum(
+            len(r["trace"]) for r in results
+        ),
+    }
+
+    save_metadata(metadata, a.runs_dir)
+
     print(render_summary(summary, "Agent eval"))
     if a.split == "test":
         run_no, changed = record_test_run(a.test_log, {"n": summary["n"], "overall": summary["overall"]}, config_fingerprint())
@@ -275,8 +345,9 @@ def cmd_fin_eval(a: argparse.Namespace) -> None:
         if run_no > 1:
             print("WARNING: the test split has been run before." + (" The system CHANGED since the previous test run: that is tuning on the test set; report the first run." if changed else ""))
     else:
-        stamp = time.strftime("%Y%m%d-%H%M%S")
-        out = Path(a.runs_dir) / f"{stamp}_dev.jsonl"
+        out = Path(a.runs_dir) / (
+            metadata["run_id"] + ".jsonl"
+        )
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text("\n".join(json.dumps(r) for r in results), encoding="utf-8")
         print(f"\nFailures:\n{render_failures(results)}\n\nFull traces: {out}")
@@ -340,6 +411,12 @@ def _add_fin_parsers(sub) -> None:
     s.add_argument("--skip-agent", action="store_true")
     s.add_argument("--judge", action="store_true", help="also LLM-judge whether cited evidence supports claims (extra API calls)")
     s.add_argument("--runs-dir", default="eval/runs")
+    s.add_argument(
+        "--trial",
+        type=int,
+        default=1,
+        help="Experiment trial number for repeated evaluations.",
+    )
     s.add_argument("--test-log", default="eval/test_runs.jsonl")
     s.set_defaults(fn=cmd_fin_eval)
 
