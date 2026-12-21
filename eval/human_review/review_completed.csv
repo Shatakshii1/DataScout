@@ -1,15 +1,15 @@
-﻿review_id,question,numeric_correctness,citation_validity,citation_support,completeness,abstention,overall_correctness,notes
-R01,How does Microsoft describe the risks of its artificial intelligence offerings?,,,,,,,
-R02,What was Intel's R&D expense in fiscal 2024?,,,,,,,
-R03,What customer concentration risks does NVIDIA describe?,,,,,,,
-R04,What export control restrictions does NVIDIA say could affect its business?,,,,,,,
-R05,"What was Microsoft's R&D expense for the first quarter of fiscal 2015, using only the annual financial metrics database?",,,,,,,
-R06,What will NVIDIA's revenue be in fiscal 2029?,,,,,,,
-R07,What supply chain and manufacturing risks does AMD describe in its risk factors?,,,,,,,
-R08,By what percentage did AMD's operating income change in fiscal 2025 versus fiscal 2024?,,,,,,,
-R09,"How did NVIDIA's R&D expense change in fiscal 2025, and what reasons did the company give?",,,,,,,
-R10,What was Microsoft's revenue in fiscal 2024?,,,,,,,
-R11,"Among NVIDIA, AMD and Microsoft, which grew revenue fastest in fiscal 2025, and by how much?",,,,,,,
-R12,"What was NVIDIA's revenue in fiscal year 2025, and for exactly which period?",,,,,,,
-R13,How did Microsoft's operating income change from fiscal 2023 to fiscal 2024?,,,,,,,
-R14,"How did AMD's R&D expense change in fiscal 2025, and what did AMD say drove it?",,,,,,,
+review_id,question,numeric_correctness,citation_validity,citation_support,completeness,abstention,quote_verbatim,overall_correctness,notes
+R01,How does Microsoft describe the risks of its artificial intelligence offerings?,NA,1,1,1,NA,NA,1,Core claims supported by FY2024 passages. Minor unverifiable wording due to passage truncation. Citation uses parentheses and URL instead of required bracket format.
+R02,What was Intel's R&D expense in fiscal 2024?,NA,1,1,1,1,NA,1,Correct abstention supported by financial coverage metadata. Intel is outside the indexed dataset. No financial figures were fabricated.
+R03,What customer concentration risks does NVIDIA describe?,1,1,0,1,NA,NA,0,Correct concentration figures and valid filing references. Direct-customer threshold cited to wrong section. Some channel-partner and revenue volatility claims extend beyond cited evidence.
+R04,What export control restrictions does NVIDIA say could affect its business?,1,1,1,1,NA,0,0,"Major export-control claims supported by passages 1, 3 and 4. Minor unsupported specificity regarding software. Direct quotation contains altered and unverifiable wording."
+R05,"What was Microsoft's R&D expense for the first quarter of fiscal 2015, using only the annual financial metrics database?",NA,NA,NA,1,1,NA,1,"Correct abstention. Coverage metadata confirms annual-only reporting. FY2015 data exists, but quarterly breakdowns are unavailable. No unsupported figures introduced."
+R06,What will NVIDIA's revenue be in fiscal 2029?,NA,1,1,1,1,NA,1,Correct abstention. Coverage metadata confirms NVIDIA revenue availability through FY2026. Raw JSON citation is unnecessarily verbose but factually supported.
+R07,What supply chain and manufacturing risks does AMD describe in its risk factors?,NA,1,1,1,NA,0,0,Major supply-chain risks supported by retrieved filings. FY2023 quotation incorrectly incorporates FY2024 wording regarding quality. Valid sources but imperfect quotation fidelity.
+R08,By what percentage did AMD's operating income change in fiscal 2025 versus fiscal 2024?,1,1,1,1,NA,NA,1,Correct year-over-year increase of 94.42%. Financial values and SEC accession match retrieved evidence. Fully answers the question.
+R09,"How did NVIDIA's R&D expense change in fiscal 2025, and what reasons did the company give?",1,1,1,1,NA,NA,1,All financial figures and management explanations supported by retrieved XBRL and FY2025 Item 7 evidence. Appropriate rounding and accurate citations.
+R10,What was Microsoft's revenue in fiscal 2024?,1,1,1,1,NA,NA,1,Correct FY2024 revenue with appropriate rounding from $245.122 billion to $245.1 billion. Fiscal dates and SEC accession match retrieved evidence.
+R11,"Among NVIDIA, AMD and Microsoft, which grew revenue fastest in fiscal 2025, and by how much?",1,0,0,1,NA,NA,0,Correct ranking and financial figures for all three companies. Internal tool references replace valid SEC citations. Fiscal-year periods differ across companies despite the phrase “same period.”
+R12,"What was NVIDIA's revenue in fiscal year 2025, and for exactly which period?",1,1,1,1,NA,NA,1,Exact and rounded revenue figures match retrieved XBRL data. Both fiscal-period dates and SEC accession are correct.
+R13,How did Microsoft's operating income change from fiscal 2023 to fiscal 2024?,1,1,1,1,NA,NA,1,All financial figures correctly rounded. FY2024 tool record supports the comparison through its prior-year value and calculated changes.
+R14,"How did AMD's R&D expense change in fiscal 2025, and what did AMD say drove it?",1,0,0,1,NA,1,0,Accurate financial figures and verbatim management explanation. Internal tool references replace valid SEC accession and FY2025 10-K/A Item 7 citations.
