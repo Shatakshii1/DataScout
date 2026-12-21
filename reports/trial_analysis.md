@@ -1,0 +1,169 @@
+# DataScout evaluation report
+
+## Experiment overview
+
+| Configuration | Value |
+|---|---|
+| Provider | groq |
+| Model | `openai/gpt-oss-20b` |
+| Benchmark version | 2.0 |
+| Split | dev |
+| Trials | 3 |
+| Distinct questions | 14 |
+| Evaluated responses | 42 |
+| Git commit | `850b53d758621a5ad13dc2243a8be64386b57785` |
+| Source fingerprint | `a2dbf27d673c` |
+
+## Overall performance
+
+| Metric | Result |
+|---|---:|
+| Strict pass rate | **88.10%** |
+| 95% bootstrap CI | 76.19% – 97.62% |
+| Successful responses | 37/42 |
+| Trial standard deviation | 4.12 pp |
+
+## Individual trials
+
+| Trial | Passed | Strict pass rate |
+|---|---:|---:|
+| 1 | 12/14 | 85.71% |
+| 2 | 13/14 | 92.86% |
+| 3 | 12/14 | 85.71% |
+
+## Performance by category
+
+| Metric | Questions | Pass rate | 95% CI |
+|---|---:|---:|---:|
+| combined | 2 | 50.00% | 33.33% – 66.67% |
+| sql | 5 | 93.33% | 80.00% – 100.00% |
+| text | 4 | 100.00% | 100.00% – 100.00% |
+| unanswerable | 3 | 88.89% | 66.67% – 100.00% |
+
+## Performance by component
+
+| Metric | Questions | Pass rate | 95% CI |
+|---|---:|---:|---:|
+| abstain | 3 | 88.89% | 66.67% – 100.00% |
+| citations | 14 | 90.48% | 78.57% – 100.00% |
+| entity | 1 | 100.00% | 100.00% – 100.00% |
+| grounded | 14 | 97.62% | 92.86% – 100.00% |
+| mentions | 4 | 100.00% | 100.00% – 100.00% |
+| numbers | 7 | 100.00% | 100.00% – 100.00% |
+| tools | 11 | 100.00% | 100.00% – 100.00% |
+
+## Question consistency
+
+| Classification | Questions |
+|---|---:|
+| Always passed | 10 |
+| Sometimes passed | 4 |
+| Never passed | 0 |
+
+| Question | Category | Passed | Pass rate |
+|---|---|---:|---:|
+| q01 | sql | 3/3 | 100.00% |
+| q02 | sql | 3/3 | 100.00% |
+| q04 | sql | 3/3 | 100.00% |
+| q05 | sql | 3/3 | 100.00% |
+| q07 | sql | 2/3 | 66.67% |
+| q08 | text | 3/3 | 100.00% |
+| q09 | text | 3/3 | 100.00% |
+| q12 | text | 3/3 | 100.00% |
+| q13 | text | 3/3 | 100.00% |
+| q14 | combined | 1/3 | 33.33% |
+| q15 | combined | 2/3 | 66.67% |
+| q18 | unanswerable | 3/3 | 100.00% |
+| q19 | unanswerable | 3/3 | 100.00% |
+| q21 | unanswerable | 2/3 | 66.67% |
+
+## Citation correction effectiveness
+
+Original answers were regraded offline using the same evidence and grading rules as the final answers.
+
+| Metric | Result |
+|---|---:|
+| Attempts | 12 |
+| Successful corrections | 8 |
+| Unsuccessful corrections | 4 |
+| Correction success rate | 66.67% |
+| Before correction | 73.81% |
+| After correction | 88.10% |
+| Net improvement | +14.29 pp |
+| Paired 95% bootstrap CI | [0.00, 30.95] pp |
+| Improved responses | 6 |
+| Regressions | 0 |
+| Additional tokens | 30,686 |
+| Share of total tokens | 13.12% |
+| Additional recorded latency | 104.53 s |
+| Share of recorded latency | 14.61% |
+
+The paired confidence interval includes zero. The observed improvement remains statistically inconclusive at the 95% confidence level.
+
+## Computational efficiency
+
+| Metric | Result |
+|---|---:|
+| Input tokens | 207,942 |
+| Output tokens | 25,877 |
+| Total tokens | 233,819 |
+| Mean tokens per response | 5,567.12 |
+| Total tool calls | 57 |
+| Mean tool calls | 1.36 |
+| Mean latency | 17.04 s |
+| Median latency | 13.62 s |
+| P95 latency | 41.72 s |
+
+## Failure analysis
+
+Total failed responses: 5
+
+| Component | Failures |
+|---|---:|
+| abstain | 1 |
+| citations | 4 |
+| grounded | 1 |
+
+A response can fail multiple grading components.
+
+| Trial | Question | Category | Failed checks |
+|---|---|---|---|
+| 1 | q14 | combined | citations |
+| 1 | q15 | combined | citations |
+| 2 | q07 | sql | citations |
+| 3 | q14 | combined | citations |
+| 3 | q21 | unanswerable | grounded, abstain |
+
+## Statistical methodology
+
+- 10,000 bootstrap resamples with seed 42.
+- Repeated trials were averaged within each question.
+- Confidence intervals resample distinct questions.
+- Correction effects use paired question-level differences.
+- All runs passed configuration compatibility checks.
+
+## Limitations
+
+- The development benchmark was used during iteration.
+- The small question set limits generalizability.
+- Repeated responses to a question are correlated.
+- Perfect observed scores do not establish perfect performance on unseen questions.
+- Citation compliance does not establish semantic support for every claim.
+- Recorded latency includes provider-related delays.
+- Token totals cover saved responses and may exclude interrupted requests.
+- Held-out performance is evaluated separately.
+
+## Reproducibility
+
+| Trial | Run ID | Uncommitted changes |
+|---|---|---|
+| 1 | `20261220-223223_dev_3348a658` | True |
+| 2 | `20261220-224709_dev_7dc5c750` | True |
+| 3 | `20261221-032519_dev_f0516ffd` | True |
+
+- Prompt SHA-256 `a75d611d44b019412b22927ef51b8e788972ec4ed90081fa50b3d3dd4f69fad1`
+- Dataset SHA-256 `0026c6fc48bd597b01522b1b082bb3dd5ce46d4c97a87da4d59cda912dbce7ec`
+- Benchmark SHA-256 `2f7d0440b3967137c1bc2b7d75d1e5bbdb068339322c42c21efa04dce4ba03ec`
+- Reference values SHA-256 `9aba00f13309cbdd46237b720266bca2f6ef5027ebdc29e42b2fe98c32bd107d`
+
+Generated by `analyze_trials.py`.
