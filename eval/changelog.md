@@ -65,3 +65,27 @@ and experimental methodology for DataScout.
 
 Baseline source commit: 2b2b85d, created after the
 initial experiments.
+
+## 2026-12-21 — Provider reliability update
+
+The first held-out evaluation attempt terminated during
+question 1 of 8 because Groq returned a response containing
+neither usable text nor tool calls.
+
+- Run ID: 20261221-184035_test_e5bbcf5a
+- Commit: fd13c63
+- Completed questions: 0
+- Aggregate evaluation results: None
+
+Added one bounded retry for empty model responses,
+response diagnostics, and cumulative retry token accounting.
+Improved rate-limit duration parsing.
+
+The model, system prompt, completion token budget, benchmark,
+grading criteria, and financial dataset remain unchanged.
+
+The three completed development trials used the previous
+provider implementation. The held-out evaluation will use
+the updated implementation.
+
+No held-out answers were used to tune the agent.
