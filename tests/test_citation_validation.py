@@ -357,3 +357,83 @@ async def test_replace_internal_reference_safely(tmp_path):
     assert result.correction_succeeded
     assert result.status == "ok"
     assert FINANCIAL_CITATION in result.answer
+
+def apply_guard(question, answer, trace):
+    from datascout.agent import _extract_citation_evidence
+    from datascout.answer_guard import guard_answer
+    return guard_answer(question, answer, trace, _extract_citation_evidence(trace))
+
+
+def record(name, output):
+    return {"name": name, "output": json.dumps(output), "is_error": False}
+
+
+def test_annual_coverage_is_not_a_value():
+    trace = [record("list_financial_coverage", {"notes": ["All values are annual."]})]
+    question = "What was first quarter revenue?"
+    answer, action = apply_guard(question, "$5,400 million", trace)
+    assert action == "quarterly_unavailable" and "$" not in answer
+    assert apply_guard(question, "Unavailable", trace) == ("Unavailable", None)
+    assert apply_guard("What is revenue?", "$12", trace)[1] == "coverage_only"
+
+
+def test_exact_amendment():
+    trace = [record("search_filings", [dict(ticker="ABC", fiscal_year=2024,
+                                            form="10-K/A", item="7", text="Expenses")])]
+    assert apply_guard("", "(ABC FY2024 10‑K/A Item 7)", trace)[0] == "[ABC FY2024 10-K/A Item 7]"
+    for bad in ["(ABC FY2024 10-K Item 7)", "(ABC FY2025 10-K/A Item 7)"]:
+        assert apply_guard("", bad, trace) == (bad, None)
+
+
+@pytest.mark.parametrize("variant", ["ok", "wrong_value", "wrong_year", "wrong_pct",
+                                     "ambiguous", "wrong_company", "error", "multiple"])
+def test_link_sources(variant):
+    question = "How did ABC R&D change in 2024?"
+    answer = ("ABC R&D rose to $12.9 billion in 2024【get_financial_metric】. "
+              "Pay rose 32% and compute rose 100%【search_filings】.")
+    hit = dict(ticker="ABC", fiscal_year=2024, form="10-K", item="7",
+               text="Research and development expenses: pay rose 32% and compute 100%.")
+    hits = [hit]
+    row = dict(value=12914000000, fiscal_year=2024, source={"accession": "0000000001-25-000001"})
+    if variant == "wrong_value":
+        row["value"] = 99
+    if variant == "wrong_year":
+        row["fiscal_year"] = 2023
+    if variant == "wrong_pct":
+        answer = answer.replace("32%", "33%")
+    if variant == "ambiguous":
+        hits.append(dict(hit, form="10-K/A"))
+    if variant == "wrong_company":
+        hit["ticker"] = "XYZ"
+    trace = [record("get_financial_metric", dict(ticker="ABC", metric="rd_expense",
+                                                unit="USD", rows=[row])),
+             record("search_filings", hits)]
+    if variant == "error":
+        trace[1]["is_error"] = True
+    if variant == "multiple":
+        trace.append(trace[0])
+    fixed, action = apply_guard(question, answer, trace)
+    if variant == "ok":
+        assert validate_citations(fixed, trace)["valid"]
+        assert "0000000001-25-000001" in fixed and "[ABC FY2024 10-K Item 7]" in fixed
+        assert apply_guard(question, fixed, trace) == (fixed, None)
+    else:
+        assert (fixed, action) == (answer, None)
+
+
+@pytest.mark.asyncio
+async def test_guard_updates_history(tmp_path):
+    call = tool_request()
+    call.content[0].name = "list_financial_coverage"
+    call.content[0].input = {}
+    agent = build_agent(tmp_path, FakeLLM([call, answer_response("It was $999 million.")]))
+
+    async def coverage(block):
+        return {"type": "tool_result", "tool_use_id": block.id, "is_error": False,
+                "content": json.dumps({"notes": ["All financial values are annual."]})}
+
+    agent._run_tool = coverage
+    result = await agent.ask("What was Q1 revenue?")
+    assert "$999" not in result.answer
+    assert result.citation_validation["guard_action"] == "quarterly_unavailable"
+    assert agent.messages[-1]["content"][0]["text"] == result.answer

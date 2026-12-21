@@ -13,6 +13,7 @@ from typing import Any
 
 from mcp import Client, StdioServerParameters
 
+from .answer_guard import guard_answer
 from .config import Settings, get_settings
 from .providers import get_provider
 from .store import Store
@@ -1069,6 +1070,18 @@ class AgentSession:
         # Final validation status
         # -----------------------------------------------------------
 
+        guard_action = None
+        if status == "ok":
+            candidate, action = guard_answer(
+                question, answer, trace, _extract_citation_evidence(trace)
+            )
+            if action:
+                checked = validate_citations(candidate, trace)
+                if checked["valid"]:
+                    guard_action = action
+                    answer, validation = candidate, checked
+                    self.messages[-1]["content"] = [{"type": "text", "text": answer}]
+
         if (
             status == "ok"
             and not validation["valid"]
@@ -1076,6 +1089,7 @@ class AgentSession:
             status = "citation_failed"
 
         validation_report = {
+            "guard_action": guard_action,
             "initial": initial_validation,
             "final": validation,
             "correction_attempted": correction_attempted,
