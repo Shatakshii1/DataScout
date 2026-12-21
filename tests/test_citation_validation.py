@@ -437,3 +437,38 @@ async def test_guard_updates_history(tmp_path):
     assert "$999" not in result.answer
     assert result.citation_validation["guard_action"] == "quarterly_unavailable"
     assert agent.messages[-1]["content"][0]["text"] == result.answer
+
+
+@pytest.mark.parametrize("variant", ["ok", "swapped", "rate", "missing", "year", "duplicate",
+                                     "wrong_metric", "negative", "ambiguous", "wrong_company"])
+def test_comparison_citations(variant):
+    question = "Which grew revenue faster in fiscal 2025, Alpha or Beta?"
+    answer = ("- Alpha: 2024 revenue $60.9 b → 2025 revenue $130.5 b, a 114.2 % increase"
+              "【assistant to=get_financial_metric†rows[1].citation】\n"
+              "- Beta: $34.6 billion, up 34.34%【get_financial_metric】.")
+    changes = {"swapped": ("60.9", "130.5"), "rate": ("114.2", "34.34"),
+               "year": ("2024", "2023"), "negative": ("114.2", "-114.2"),
+               "ambiguous": ("Alpha:", "Alpha and Beta:"), "wrong_company": ("Alpha:", "Beta:")}
+    if variant in changes:
+        answer = answer.replace(*changes[variant])
+
+    def result(company, prior, current, change, accession):
+        row = dict(fiscal_year=2025, value=current, prior_value=prior,
+                   change_pct=change, source={"accession": accession})
+        return record("get_financial_metric", dict(ticker=company[:2].upper(),
+                      company=company.upper() + " CORP", unit="USD", rows=[row],
+                      metric="rd_expense" if variant == "wrong_metric" else "revenue"))
+
+    a, b = "0000000001-26-000001", "0000000002-26-000002"
+    trace = [result("Beta", 25785e6, 34639e6, 34.34, b),
+             result("Alpha", 60922e6, 130497e6, 114.2, a)]
+    if variant == "duplicate":
+        trace.append(trace[0])
+    if variant == "missing":
+        trace.pop()
+    fixed, action = apply_guard(question, answer, trace)
+    if variant == "ok":
+        assert a in fixed.splitlines()[0] and b in fixed.splitlines()[1]
+        assert validate_citations(fixed, trace)["valid"]
+    else:
+        assert (fixed, action) == (answer, None)

@@ -85,6 +85,75 @@ def _resolve_pair(question, answer, tools, evidence):
     return f"{first} (SEC XBRL, accession {accession}){explanation} {filing}{tail}"
 
 
+def _comparison_citations(question, answer, tools, evidence):
+    """Resolve per-company revenue bullets by evidence, never by call order."""
+    if "【" not in answer or not re.search(r"\brevenue\b", question, re.I):
+        return answer
+    years = set(re.findall(r"\b(?:19|20)\d{2}\b", question))
+    if len(years) != 1:
+        return answer
+    year = int(years.pop())
+    companies = {}
+    for name, data in tools:
+        if name != "get_financial_metric":
+            continue
+        if (not isinstance(data, dict) or data.get("metric") != "revenue"
+                or data.get("unit") != "USD" or not isinstance(data.get("rows"), list)):
+            return answer
+        ticker, company = data.get("ticker"), data.get("company")
+        if not isinstance(ticker, str) or not isinstance(company, str) or ticker in companies:
+            return answer
+        if not _mentions_company(question, ticker, company):
+            return answer
+        rows = [r for r in data["rows"] if isinstance(r, dict)
+                and str(r.get("fiscal_year")) == str(year)]
+        if len(rows) != 1 or not isinstance(rows[0].get("source"), dict):
+            return answer
+        row = rows[0]
+        source = row["source"].get("accession")
+        values = (row.get("prior_value"), row.get("value"), row.get("change_pct"))
+        if (not isinstance(source, str) or source not in evidence["financial"]
+                or not all(type(v) in (int, float) and v > 0 for v in values)):
+            return answer
+        companies[ticker] = company, source, values
+    if len(companies) < 2:
+        return answer
+
+    seen = set()
+    parts = []
+    for line in answer.splitlines(keepends=True):
+        refs = list(re.finditer(r"【[^】\n]*get_financial_metric[^】\n]*】", line, re.I))
+        if not refs:
+            parts.append(line)
+            continue
+        if len(refs) != 1:
+            return answer
+        ref = refs[0]
+        claim = normalize_text(line[:ref.start()]).replace("*", "")
+        names = [t for t, (company, _, _) in companies.items()
+                 if _mentions_company(claim, t, company)]
+        if len(names) != 1 or names[0] in seen:
+            return answer
+        ticker = names[0]
+        _, source, (prior, current, change) = companies[ticker]
+        dates = [int(y) for y in re.findall(r"(?<![\d$])(?:19|20)\d{2}\b", claim)]
+        amounts = parse_amounts(claim)
+        dollars = [a for a in amounts if a.kind == "usd"]
+        rates = [a for a in amounts if a.kind == "pct"]
+        if (dates not in ([], [year], [year - 1, year])
+                or len(dollars) > 2 or len(rates) != 1
+                or not amount_matches(rates[0], change)
+                or re.search(r"\b(?:fell|down|decreas\w*|declin\w*|drop\w*)\b|[-−]\s*[$\d]", claim, re.I)
+                or re.search(r"[\w$%]", line[ref.end():])):
+            return answer
+        expected = [prior, current] if len(dollars) == 2 else [current]
+        if any(not amount_matches(a, v) for a, v in zip(dollars, expected)):
+            return answer
+        seen.add(ticker)
+        parts.append(line[:ref.start()] + f" (SEC XBRL, accession {source})" + line[ref.end():])
+    return "".join(parts) if seen == companies.keys() else answer
+
+
 def guard_answer(question, answer, trace, evidence):
     tools = []
     for entry in trace:
@@ -115,5 +184,6 @@ def guard_answer(question, answer, trace, evidence):
         return match.group(0)
 
     fixed = _PAREN.sub(canonical, answer)
+    fixed = _comparison_citations(question, fixed, tools, evidence)
     fixed = _resolve_pair(question, fixed, tools, evidence)
     return fixed, "citation_format" if fixed != answer else None

@@ -42,6 +42,9 @@ def main():
                     new = question_checks(q, verified, fixed, trace)["passed"]
                     print(run, r["id"], action, old, "->", new)
                     print(fixed)
+            if not new:
+                print(run, r["id"], "still failing", r.get("components"))
+                print(answer)
             before += old
             after += new
             total += 1
