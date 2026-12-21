@@ -89,3 +89,32 @@ provider implementation. The held-out evaluation will use
 the updated implementation.
 
 No held-out answers were used to tune the agent.
+
+## 2026-12-21 — Evaluation failure handling
+
+Three held-out evaluation attempts terminated during the
+first question before producing any aggregate scores.
+
+| Attempt | Run ID | Failure |
+|---------|--------|---------|
+| 1 | 20261221-184035_test_e5bbcf5a | Empty model response |
+| 2 | 20261221-184936_test_470db3ab | Output parsing failure |
+| 3 | 20261221-225236_test_0bbdb9cd | Output parsing failure |
+
+A diagnostic experiment on development question q07
+completed successfully in all three repetitions.
+The original failure could not be reproduced on that example.
+
+### Recovery policy
+
+- Allow two shared retries for empty or unparseable responses.
+- Count exhausted generation retries as provider failures.
+- Continue evaluating subsequent questions.
+- Include provider failures in strict pass rate.
+- Report completion rate and conditional pass rate separately.
+- Propagate unexpected programming and configuration errors.
+
+The model, prompt, token budget, dataset, benchmark and
+grading criteria remain unchanged.
+
+Development results were obtained before this recovery update.

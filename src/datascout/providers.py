@@ -8,22 +8,30 @@ import random
 import re
 from types import SimpleNamespace
 
-from groq import AsyncGroq, RateLimitError
+from groq import AsyncGroq, BadRequestError, RateLimitError
 
 logger = logging.getLogger(__name__)
 
 
-class EmptyGroqResponse(RuntimeError):
-    """No usable answer after the single empty-response retry."""
+GENERATION_RETRIES = 2
+
+
+class GenerationFailure(RuntimeError):
+    """A recognized generation failure exhausted its recovery budget."""
+
+    def __init__(self, reason, tokens_in, tokens_out):
+        self.reason = reason
+        self.input_tokens = tokens_in
+        self.output_tokens = tokens_out
+        super().__init__(f"Groq generation failed after three attempts ({reason})")
+
+
+class EmptyGroqResponse(GenerationFailure):
+    """No usable text or tool calls on the last attempt."""
 
     def __init__(self, reason, tokens_in, tokens_out):
         self.finish_reason = reason
-        self.input_tokens = tokens_in
-        self.output_tokens = tokens_out
-        super().__init__(
-            f"Groq returned no text or tool calls after two responses "
-            f"(finish_reason={reason}, reported_tokens={tokens_in}/{tokens_out})"
-        )
+        super().__init__("empty_response", tokens_in, tokens_out)
 
 
 class GroqProvider:
@@ -102,11 +110,26 @@ class GroqProvider:
             kwargs["tool_choice"] = "auto"
 
         tokens_in = tokens_out = 0
-        empty_count = rate_errors = 0
+        empty_count = generation_retries = rate_errors = 0
         usage_complete = True
         while True:
             try:
                 response = await self.client.chat.completions.create(**kwargs)
+            except BadRequestError as exc:
+                body = getattr(exc, "body", None)
+                body = body if isinstance(body, dict) else {}
+                detail = body.get("error") or body
+                code = detail.get("code") if isinstance(detail, dict) else None
+                if (code or getattr(exc, "code", None)) != "output_parse_failed":
+                    raise
+                usage_complete = False
+                if generation_retries >= GENERATION_RETRIES:
+                    raise GenerationFailure("output_parse_failed", tokens_in, tokens_out) from None
+                logger.warning("Groq output_parse_failed. Generation retry %d/%d",
+                               generation_retries + 1, GENERATION_RETRIES)
+                await asyncio.sleep(2 ** generation_retries)
+                generation_retries += 1
+                continue
             except RateLimitError as exc:
                 rate_errors += 1
                 if rate_errors >= 6:
@@ -176,20 +199,22 @@ class GroqProvider:
                         complete=usage_complete,
                     ),
                     empty_retries=empty_count,
+                    generation_retries=generation_retries,
                 )
 
             # Keep the original request unchanged. No message is appended here.
             details = getattr(usage, "completion_tokens_details", None)
             logger.warning(
-                "Groq empty response %d/2 finish_reason=%s prompt_tokens=%s "
+                "Groq empty response on attempt %d/3 finish_reason=%s prompt_tokens=%s "
                 "completion_tokens=%s reasoning_tokens=%s max_completion_tokens=%s",
-                empty_count + 1, reason, prompt, completion,
+                generation_retries + 1, reason, prompt, completion,
                 getattr(details, "reasoning_tokens", None), max_tokens,
             )
-            if empty_count:
+            if generation_retries >= GENERATION_RETRIES:
                 raise EmptyGroqResponse(reason, tokens_in, tokens_out)
             empty_count += 1
-            await asyncio.sleep(1)
+            await asyncio.sleep(2 ** generation_retries)
+            generation_retries += 1
 
     async def close(self):
         await self.client.close()

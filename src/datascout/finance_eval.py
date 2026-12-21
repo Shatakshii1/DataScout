@@ -5,6 +5,7 @@ company/metric/year, so there is one place where ground truth lives and every go
 """
 from __future__ import annotations
 
+import time
 from typing import Any
 
 from .evaluate import per_question, resolve_rows
@@ -79,6 +80,8 @@ async def run_agent_eval(
     on_question_complete=None,
 ) -> list[dict]:
 
+    from .providers import GenerationFailure
+
     out = list(initial_results or [])
     completed = len(out)
 
@@ -101,7 +104,28 @@ async def run_agent_eval(
 
         session.reset()
 
-        res = await session.ask(row["question"])
+        started = time.perf_counter()
+        try:
+            res = await session.ask(row["question"])
+        except GenerationFailure as exc:
+            # No fabricated answer, abstention credit, component scores or judge.
+            # Only the failed provider call's reported usage is available here.
+            out.append({
+                "id": row["id"], "category": row["category"],
+                "split": row["split"], "question": row["question"],
+                "status": "provider_failure", "provider_error": exc.reason,
+                "passed": False, "components": {}, "answer": "", "trace": [],
+                "steps": None, "usage_complete": False,
+                "tokens_in": exc.input_tokens, "tokens_out": exc.output_tokens,
+                "latency_s": round(time.perf_counter() - started, 3),
+                "original_answer": None, "citation_validation": {},
+                "correction_attempted": False, "correction_succeeded": False,
+                "correction_input_tokens": 0, "correction_output_tokens": 0,
+                "correction_latency_s": 0.0,
+            })
+            if on_question_complete is not None:
+                on_question_complete(out)
+            continue
 
         rec = {
             "id": row["id"],
@@ -172,9 +196,16 @@ def summarize(results: list[dict]) -> dict:
         for k, v in r["components"].items():
             comp.setdefault(k, []).append(float(v))
     n = len(results)
+    completed = [r for r in results if r.get("status") != "provider_failure"]
+    count = len(completed)
+    success = sum(bool(r["passed"]) for r in completed)
     judged = [r["judge"] for r in results if r.get("judge") and r["judge"].get("claims")]
     return {
         "n": n,
+        "provider_failures": n - count,
+        "completed": count,
+        "completion_rate": count / n if n else None,
+        "conditional_pass_rate": success / count if count else None,
         "overall": bootstrap_ci([float(r["passed"]) for r in results]),
         "by_category": {c: (len(v), bootstrap_ci(v)) for c, v in sorted(cats.items())},
         "components": {k: (len(v), bootstrap_ci(v)) for k, v in sorted(comp.items())},
@@ -188,6 +219,15 @@ def summarize(results: list[dict]) -> dict:
 
 def render_summary(s: dict, title: str) -> str:
     lines = [f"{title}: {s['n']} questions", f"  strict pass rate : {fmt_ci(s['overall'])}   (95% bootstrap CI)", "  by category:"]
+    conditional = s["conditional_pass_rate"]
+    completion = s["completion_rate"]
+    lines[2:2] = [
+        f"  provider failures: {s['provider_failures']}",
+        "  completion rate: " + (f"{completion:.2%}" if completion is not None else "N/A"),
+        "  pass among completed: " + (f"{conditional:.2%}" if conditional is not None else "N/A"),
+    ]
+    if s["provider_failures"]:
+        lines.insert(5, "  Component checks exclude provider failures. Token and tool counts are partial.")
     lines += [f"    {c:<13} n={n:<3} {fmt_ci(ci)}" for c, (n, ci) in s["by_category"].items()]
     lines.append("  by component (n = questions where it applies):")
     lines += [f"    {k:<10} n={n:<3} {fmt_ci(ci)}" for k, (n, ci) in s["components"].items()]
@@ -201,6 +241,9 @@ def render_failures(results: list[dict]) -> str:
     lines = []
     for r in results:
         if r["passed"]:
+            continue
+        if r.get("status") == "provider_failure":
+            lines.append(f"- {r['id']} [{r['category']}] provider_failure ({r['provider_error']})")
             continue
         failed = [k for k, v in r["components"].items() if not v]
         lines.append(f"- {r['id']} [{r['category']}] failed: {', '.join(failed)}")

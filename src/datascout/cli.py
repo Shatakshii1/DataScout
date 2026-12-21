@@ -403,7 +403,12 @@ def cmd_fin_eval(a: argparse.Namespace) -> None:
         time.perf_counter() - started, 3
     )
 
+    reliability = {k: summary[k] for k in (
+        "provider_failures", "completed", "completion_rate", "conditional_pass_rate"
+    )}
     metadata["results"] = {
+        **reliability,
+        "partial_usage_on_failure": bool(summary["provider_failures"]),
         "questions": len(results),
         "passed": sum(bool(r["passed"]) for r in results),
         "strict_pass_rate": summary["overall"][0],
@@ -423,7 +428,7 @@ def cmd_fin_eval(a: argparse.Namespace) -> None:
 
     print(render_summary(summary, "Agent eval"))
     if a.split == "test":
-        run_no, changed = record_test_run(a.test_log, {"n": summary["n"], "overall": summary["overall"]}, config_fingerprint())
+        run_no, changed = record_test_run(a.test_log, {"n": summary["n"], "overall": summary["overall"], **reliability}, config_fingerprint())
         print(f"\nTest split run #{run_no} logged to {a.test_log}. Per-question details are intentionally not shown.")
         if run_no > 1:
             print("WARNING: the test split has been run before." + (" The system CHANGED since the previous test run: that is tuning on the test set; report the first run." if changed else ""))

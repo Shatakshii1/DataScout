@@ -65,14 +65,14 @@ async def test_recovery(adapter, kind, caplog):
     assert "private question" not in caplog.text
 
 
-async def test_two_empty_responses_stop(adapter):
+async def test_three_empty_responses_stop(adapter):
     provider, create = adapter
-    create.side_effect = [response(), response(), response("unreachable")]
+    create.side_effect = [response(), response(), response(), response("unreachable")]
     with pytest.raises(providers.EmptyGroqResponse) as exc:
         await provider.create("model", [])
-    assert create.await_count == 2
-    assert exc.value.input_tokens == 20
-    assert exc.value.output_tokens == 8
+    assert create.await_count == 3
+    assert exc.value.input_tokens == 30
+    assert exc.value.output_tokens == 12
 
 
 async def test_tool_only(adapter):
@@ -135,3 +135,95 @@ async def test_long_rate_limit(adapter):
     with pytest.raises(RateLimitError):
         await provider.create("model", [])
     create.assert_awaited_once()
+
+
+def bad_request(code="output_parse_failed", nested=True):
+    http = httpx.Response(400, request=httpx.Request("POST", "https://example.org"))
+    body = {"code": code, "message": "synthetic"}
+    return providers.BadRequestError(
+        "bad request", response=http, body={"error": body} if nested else body
+    )
+
+
+@pytest.mark.parametrize("nested", [False, True])
+async def test_parse_recovery(adapter, nested):
+    provider, create = adapter
+    create.side_effect = [bad_request(nested=nested), response("OK")]
+    result = await provider.create("model", [])
+    assert result.content[0].text == "OK"
+    assert not result.usage.complete
+    assert result.generation_retries == 1
+    assert create.await_args_list[0] == create.await_args_list[1]
+
+
+async def test_mixed_failures_share_budget(adapter):
+    provider, create = adapter
+    create.side_effect = [bad_request(), response(), bad_request(), response("unused")]
+    with pytest.raises(providers.GenerationFailure) as exc:
+        await provider.create("model", [])
+    assert exc.value.reason == "output_parse_failed"
+    assert create.await_count == 3
+    assert exc.value.input_tokens == 10
+    assert [c.args[0] for c in providers.asyncio.sleep.await_args_list] == [1, 2]
+
+
+async def test_unrelated_bad_request_stops(adapter):
+    provider, create = adapter
+    create.side_effect = bad_request("invalid_schema")
+    with pytest.raises(providers.BadRequestError):
+        await provider.create("model", [])
+    create.assert_awaited_once()
+
+
+def sample_row(i):
+    return dict(id=f"demo{i}", question="synthetic", category="text",
+                split="dev", expected={})
+
+
+async def test_eval_continues_after_parse_failure(adapter, monkeypatch):
+    from datascout import finance_eval as ev
+    provider, create = adapter
+    create.side_effect = [bad_request() for _ in range(3)] + [response("OK")]
+
+    async def ask(question):
+        result = await provider.create("model", [])
+        return NS(answer=result.content[0].text, steps=1, trace=[], status="ok",
+                  input_tokens=10, output_tokens=4, latency_s=1.0)
+
+    session = NS(reset=Mock(), ask=ask)
+    grade = Mock(return_value={"passed": True, "components": {"grounded": True}})
+    monkeypatch.setattr(ev, "question_checks", grade)
+    snapshots = []
+    results = await ev.run_agent_eval(
+        [sample_row(1), sample_row(2)], {}, session,
+        on_question_complete=lambda rows: snapshots.append(list(rows)),
+    )
+    assert [len(snapshot) for snapshot in snapshots] == [1, 2]
+    assert session.reset.call_count == 2
+    grade.assert_called_once()
+    assert results[0]["status"] == "provider_failure"
+    assert results[0]["passed"] is False
+    assert results[1]["passed"] is True
+    assert "provider_failure" in ev.render_failures(results)
+    summary = ev.summarize(results)
+    assert summary["overall"][0] == summary["completion_rate"] == 0.5
+    assert summary["conditional_pass_rate"] == 1
+    assert summary["components"]["grounded"][0] == 1
+    assert "demo1" not in ev.render_summary(summary, "Evaluation")
+
+
+async def test_all_generation_failures():
+    from datascout import finance_eval as ev
+    session = NS(reset=Mock(), ask=AsyncMock(side_effect=providers.EmptyGroqResponse("stop", 0, 0)))
+    results = await ev.run_agent_eval([sample_row(1)], {}, session)
+    summary = ev.summarize(results)
+    assert summary["completion_rate"] == summary["overall"][0] == 0
+    assert summary["conditional_pass_rate"] is None
+    assert "N/A" in ev.render_summary(summary, "Evaluation")
+
+
+async def test_programming_error_propagates():
+    from datascout import finance_eval as ev
+    session = NS(reset=Mock(), ask=AsyncMock(side_effect=RuntimeError("bug")))
+    with pytest.raises(RuntimeError, match="bug"):
+        await ev.run_agent_eval([sample_row(1)], {}, session)
