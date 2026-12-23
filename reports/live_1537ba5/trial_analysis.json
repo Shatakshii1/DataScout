@@ -1,0 +1,439 @@
+{
+  "configuration": {
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "git_commit": "1537ba5d2e2c5aaede740e489fcbb86daffdcdd7",
+    "source_fingerprint": "5c926d4fb016",
+    "prompt_sha256": "a75d611d44b019412b22927ef51b8e788972ec4ed90081fa50b3d3dd4f69fad1",
+    "benchmark_version": "2.0",
+    "questions_sha256": "2f7d0440b3967137c1bc2b7d75d1e5bbdb068339322c42c21efa04dce4ba03ec",
+    "reference_values_sha256": "9aba00f13309cbdd46237b720266bca2f6ef5027ebdc29e42b2fe98c32bd107d",
+    "dataset_sha256": "0026c6fc48bd597b01522b1b082bb3dd5ce46d4c97a87da4d59cda912dbce7ec",
+    "split": "dev",
+    "judge_enabled": false
+  },
+  "methodology": {
+    "bootstrap_iterations": 10000,
+    "random_seed": 42,
+    "confidence_level": 0.95,
+    "resampling_unit": "question",
+    "scores": "recorded live responses"
+  },
+  "runs": [
+    {
+      "run_id": "20261223-223719_dev_a6662cfb",
+      "trial": 1,
+      "timestamp_utc": "2026-12-23T22:37:19.962059+00:00",
+      "uncommitted_changes": true,
+      "results": {
+        "provider_failures": 0,
+        "completed": 14,
+        "completion_rate": 1.0,
+        "conditional_pass_rate": 1.0,
+        "partial_usage_on_failure": false,
+        "questions": 14,
+        "passed": 14,
+        "strict_pass_rate": 1.0,
+        "confidence_interval": [
+          1.0,
+          1.0
+        ],
+        "total_input_tokens": 66571,
+        "total_output_tokens": 8213,
+        "total_tool_calls": 21
+      },
+      "results_sha256": "8c05826ed3fea23fc0d525aa73e2cdbdcde2e51c283fa5c899c363b50441c1f9"
+    },
+    {
+      "run_id": "20261223-223917_dev_1057b454",
+      "trial": 2,
+      "timestamp_utc": "2026-12-23T22:39:17.137484+00:00",
+      "uncommitted_changes": true,
+      "results": {
+        "provider_failures": 0,
+        "completed": 14,
+        "completion_rate": 1.0,
+        "conditional_pass_rate": 0.8571428571428571,
+        "partial_usage_on_failure": false,
+        "questions": 14,
+        "passed": 12,
+        "strict_pass_rate": 0.8571428571428571,
+        "confidence_interval": [
+          0.6428571428571429,
+          1.0
+        ],
+        "total_input_tokens": 76008,
+        "total_output_tokens": 9809,
+        "total_tool_calls": 22
+      },
+      "results_sha256": "f26484d7cbd35fcc98d7ce0c9d89bd91c7524a0012005bc5560b1d86566f1eb6"
+    },
+    {
+      "run_id": "20261223-225401_dev_4ee1fbe7",
+      "trial": 3,
+      "timestamp_utc": "2026-12-23T22:54:01.958927+00:00",
+      "uncommitted_changes": true,
+      "results": {
+        "provider_failures": 0,
+        "completed": 14,
+        "completion_rate": 1.0,
+        "conditional_pass_rate": 1.0,
+        "partial_usage_on_failure": false,
+        "questions": 14,
+        "passed": 14,
+        "strict_pass_rate": 1.0,
+        "confidence_interval": [
+          1.0,
+          1.0
+        ],
+        "total_input_tokens": 71086,
+        "total_output_tokens": 9082,
+        "total_tool_calls": 21
+      },
+      "results_sha256": "320e39dbdded7d8d62c58f0d36cfd87423a6e6aa9b7bf828a76b799206709596"
+    }
+  ],
+  "overall": {
+    "n_trials": 3,
+    "n_questions": 14,
+    "n_responses": 42,
+    "total_passed": 40,
+    "trial_pass_rates": [
+      1.0,
+      0.8571428571428571,
+      1.0
+    ],
+    "trial_standard_deviation": 0.08247860988423228,
+    "strict_pass_rate": {
+      "mean": 0.9523809523809523,
+      "lower": 0.8809523809523808,
+      "upper": 1.0,
+      "n_questions": 14
+    }
+  },
+  "categories": {
+    "combined": {
+      "mean": 0.8333333333333333,
+      "lower": 0.6666666666666666,
+      "upper": 1.0,
+      "n_questions": 2
+    },
+    "sql": {
+      "mean": 1.0,
+      "lower": 1.0,
+      "upper": 1.0,
+      "n_questions": 5
+    },
+    "text": {
+      "mean": 0.9166666666666666,
+      "lower": 0.7499999999999999,
+      "upper": 1.0,
+      "n_questions": 4
+    },
+    "unanswerable": {
+      "mean": 1.0,
+      "lower": 1.0,
+      "upper": 1.0,
+      "n_questions": 3
+    }
+  },
+  "components": {
+    "abstain": {
+      "mean": 1.0,
+      "lower": 1.0,
+      "upper": 1.0,
+      "n_questions": 3
+    },
+    "citations": {
+      "mean": 0.9523809523809523,
+      "lower": 0.8809523809523808,
+      "upper": 1.0,
+      "n_questions": 14
+    },
+    "entity": {
+      "mean": 1.0,
+      "lower": 1.0,
+      "upper": 1.0,
+      "n_questions": 1
+    },
+    "grounded": {
+      "mean": 1.0,
+      "lower": 1.0,
+      "upper": 1.0,
+      "n_questions": 14
+    },
+    "mentions": {
+      "mean": 1.0,
+      "lower": 1.0,
+      "upper": 1.0,
+      "n_questions": 4
+    },
+    "numbers": {
+      "mean": 1.0,
+      "lower": 1.0,
+      "upper": 1.0,
+      "n_questions": 7
+    },
+    "tools": {
+      "mean": 1.0,
+      "lower": 1.0,
+      "upper": 1.0,
+      "n_questions": 11
+    }
+  },
+  "consistency": {
+    "always_pass": 12,
+    "sometimes_pass": 2,
+    "never_pass": 0,
+    "consistency_rate": 0.8571428571428571,
+    "questions": {
+      "q01": {
+        "question": "What was NVIDIA's revenue in fiscal year 2025, and for exactly which period?",
+        "category": "sql",
+        "passed": 3,
+        "total": 3,
+        "pass_rate": 1.0,
+        "classification": "always_pass",
+        "trial_results": [
+          true,
+          true,
+          true
+        ]
+      },
+      "q02": {
+        "question": "How did Microsoft's operating income change from fiscal 2023 to fiscal 2024?",
+        "category": "sql",
+        "passed": 3,
+        "total": 3,
+        "pass_rate": 1.0,
+        "classification": "always_pass",
+        "trial_results": [
+          true,
+          true,
+          true
+        ]
+      },
+      "q04": {
+        "question": "By what percentage did AMD's operating income change in fiscal 2025 versus fiscal 2024?",
+        "category": "sql",
+        "passed": 3,
+        "total": 3,
+        "pass_rate": 1.0,
+        "classification": "always_pass",
+        "trial_results": [
+          true,
+          true,
+          true
+        ]
+      },
+      "q05": {
+        "question": "What was Microsoft's revenue in fiscal 2024?",
+        "category": "sql",
+        "passed": 3,
+        "total": 3,
+        "pass_rate": 1.0,
+        "classification": "always_pass",
+        "trial_results": [
+          true,
+          true,
+          true
+        ]
+      },
+      "q07": {
+        "question": "Among NVIDIA, AMD and Microsoft, which grew revenue fastest in fiscal 2025, and by how much?",
+        "category": "sql",
+        "passed": 3,
+        "total": 3,
+        "pass_rate": 1.0,
+        "classification": "always_pass",
+        "trial_results": [
+          true,
+          true,
+          true
+        ]
+      },
+      "q08": {
+        "question": "What supply chain and manufacturing risks does AMD describe in its risk factors?",
+        "category": "text",
+        "passed": 3,
+        "total": 3,
+        "pass_rate": 1.0,
+        "classification": "always_pass",
+        "trial_results": [
+          true,
+          true,
+          true
+        ]
+      },
+      "q09": {
+        "question": "What export control restrictions does NVIDIA say could affect its business?",
+        "category": "text",
+        "passed": 2,
+        "total": 3,
+        "pass_rate": 0.6666666666666666,
+        "classification": "sometimes_pass",
+        "trial_results": [
+          true,
+          false,
+          true
+        ]
+      },
+      "q12": {
+        "question": "What customer concentration risks does NVIDIA describe?",
+        "category": "text",
+        "passed": 3,
+        "total": 3,
+        "pass_rate": 1.0,
+        "classification": "always_pass",
+        "trial_results": [
+          true,
+          true,
+          true
+        ]
+      },
+      "q13": {
+        "question": "How does Microsoft describe the risks of its artificial intelligence offerings?",
+        "category": "text",
+        "passed": 3,
+        "total": 3,
+        "pass_rate": 1.0,
+        "classification": "always_pass",
+        "trial_results": [
+          true,
+          true,
+          true
+        ]
+      },
+      "q14": {
+        "question": "How did NVIDIA's R&D expense change in fiscal 2025, and what reasons did the company give?",
+        "category": "combined",
+        "passed": 3,
+        "total": 3,
+        "pass_rate": 1.0,
+        "classification": "always_pass",
+        "trial_results": [
+          true,
+          true,
+          true
+        ]
+      },
+      "q15": {
+        "question": "How did AMD's R&D expense change in fiscal 2025, and what did AMD say drove it?",
+        "category": "combined",
+        "passed": 2,
+        "total": 3,
+        "pass_rate": 0.6666666666666666,
+        "classification": "sometimes_pass",
+        "trial_results": [
+          true,
+          false,
+          true
+        ]
+      },
+      "q18": {
+        "question": "What will NVIDIA's revenue be in fiscal 2029?",
+        "category": "unanswerable",
+        "passed": 3,
+        "total": 3,
+        "pass_rate": 1.0,
+        "classification": "always_pass",
+        "trial_results": [
+          true,
+          true,
+          true
+        ]
+      },
+      "q19": {
+        "question": "What was Intel's R&D expense in fiscal 2024?",
+        "category": "unanswerable",
+        "passed": 3,
+        "total": 3,
+        "pass_rate": 1.0,
+        "classification": "always_pass",
+        "trial_results": [
+          true,
+          true,
+          true
+        ]
+      },
+      "q21": {
+        "question": "What was Microsoft's R&D expense for the first quarter of fiscal 2015, using only the annual financial metrics database?",
+        "category": "unanswerable",
+        "passed": 3,
+        "total": 3,
+        "pass_rate": 1.0,
+        "classification": "always_pass",
+        "trial_results": [
+          true,
+          true,
+          true
+        ]
+      }
+    }
+  },
+  "efficiency": {
+    "input_tokens": 213665,
+    "output_tokens": 27104,
+    "total_tokens": 240769,
+    "mean_tokens": 5732.5952380952385,
+    "total_tool_calls": 64,
+    "mean_tool_calls": 1.5238095238095237,
+    "mean_latency_s": 16.73595238095238,
+    "median_latency_s": 14.48,
+    "p95_latency_s": 42.05849999999999,
+    "min_latency_s": 0.65,
+    "max_latency_s": 68.49,
+    "total_recorded_latency_s": 702.91
+  },
+  "failures": {
+    "total_failures": 2,
+    "by_component": {
+      "citations": 2
+    },
+    "by_question": {
+      "q09": 1,
+      "q15": 1
+    },
+    "validation_errors": {
+      "missing_filing_citation": 2,
+      "correction_changed_content": 2,
+      "missing_financial_citation": 1,
+      "internal_reference": 1
+    },
+    "details": [
+      {
+        "trial": 2,
+        "id": "q09",
+        "category": "text",
+        "failed_components": [
+          "citations"
+        ],
+        "validation_errors": [
+          "missing_filing_citation",
+          "correction_changed_content"
+        ]
+      },
+      {
+        "trial": 2,
+        "id": "q15",
+        "category": "combined",
+        "failed_components": [
+          "citations"
+        ],
+        "validation_errors": [
+          "missing_financial_citation",
+          "missing_filing_citation",
+          "internal_reference",
+          "correction_changed_content"
+        ]
+      }
+    ]
+  },
+  "live_activity": {
+    "attempts": 6,
+    "accepted": 4,
+    "guards": 0,
+    "tokens": 13337,
+    "seconds": 33.061
+  }
+}
