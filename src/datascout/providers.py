@@ -120,12 +120,20 @@ class GroqProvider:
                 body = body if isinstance(body, dict) else {}
                 detail = body.get("error") or body
                 code = detail.get("code") if isinstance(detail, dict) else None
-                if (code or getattr(exc, "code", None)) != "output_parse_failed":
+                code = code or getattr(exc, "code", None)
+                # Reject unwanted calls without parsing or executing their arguments.
+                disabled_call = (
+                    code == "tool_use_failed"
+                    and tool_choice == {"type": "none"}
+                    and isinstance(detail, dict)
+                    and "tool choice is none" in str(detail.get("message", "")).lower()
+                )
+                if code != "output_parse_failed" and not disabled_call:
                     raise
                 usage_complete = False
                 if generation_retries >= GENERATION_RETRIES:
-                    raise GenerationFailure("output_parse_failed", tokens_in, tokens_out) from None
-                logger.warning("Groq output_parse_failed. Generation retry %d/%d",
+                    raise GenerationFailure(code, tokens_in, tokens_out) from None
+                logger.warning("Groq %s. Generation retry %d/%d", code,
                                generation_retries + 1, GENERATION_RETRIES)
                 await asyncio.sleep(2 ** generation_retries)
                 generation_retries += 1
